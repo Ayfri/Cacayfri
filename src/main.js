@@ -38,6 +38,37 @@ document.addEventListener('DOMContentLoaded', () => {
 	const poopEl = document.getElementById('poop-of-the-day');
 	if (poopEl) poopEl.textContent = poopsOfTheDay[Math.floor(Math.random() * poopsOfTheDay.length)];
 
+	// ── Scroll reveal ──────────────────────────────────────────
+	const revealObserver = new IntersectionObserver((entries) => {
+		entries.forEach(entry => {
+			if (entry.isIntersecting) {
+				entry.target.classList.replace('reveal-hidden', 'reveal-visible');
+				revealObserver.unobserve(entry.target);
+			}
+		});
+	}, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+
+	document.querySelectorAll('article').forEach((el, i) => {
+		el.classList.add('reveal-hidden');
+		el.style.transitionDelay = `${(i % 3) * 60}ms`;
+		revealObserver.observe(el);
+	});
+
+	// ── 3D tilt on article cards ───────────────────────────────
+	document.querySelectorAll('article').forEach(card => {
+		card.addEventListener('mousemove', e => {
+			const r = card.getBoundingClientRect();
+			const x = (e.clientX - r.left) / r.width  - 0.5;
+			const y = (e.clientY - r.top)  / r.height - 0.5;
+			card.style.transform = `translateY(-4px) rotateY(${x * 5}deg) rotateX(${-y * 4}deg)`;
+			card.style.transition = 'transform 0.1s ease';
+		});
+		card.addEventListener('mouseleave', () => {
+			card.style.transform = '';
+			card.style.transition = 'transform 0.4s cubic-bezier(0.23,1,0.32,1), box-shadow 0.4s cubic-bezier(0.23,1,0.32,1)';
+		});
+	});
+
 	// Attach form buttons
 	document.querySelector('#poop-quiz button')?.addEventListener('click', evaluateQuiz);
 	document.querySelector('#user-submissions button')?.addEventListener('click', submitStory);

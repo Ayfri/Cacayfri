@@ -17,6 +17,17 @@
 </head>
 <body>
 	<header>
+		<div class="ticker-bar" aria-hidden="true">
+			<span class="ticker-inner">
+				💩 BREAKING: Scientists confirm poop is still brown — full report at 11 &nbsp;| 
+				💩 EXCLUSIVE: Wombat cubes defy Euclidean geometry; experts baffled &nbsp;| 
+				💩 LOCAL MAN achieves three consecutive Bristol Type 4s; remains humble &nbsp;| 
+				💩 ALERT: International Poop Day tickets selling fast — do not miss &nbsp;| 
+				💩 DEVELOPING: Study confirms 1 in 1 people poops regularly &nbsp;| 
+				💩 MARKETS: Poop futures up 4.2% on spicy food season outlook &nbsp;| 
+				💩 HOT TAKE: Is your poop trying to tell you something? We asked 12 raccoons &nbsp;| 
+			</span>
+		</div>
 		<div class="header-top">
 			<svg class="logo" viewBox="-2 -6 68 80" xmlns="http://www.w3.org/2000/svg">
 				<defs>
@@ -90,7 +101,7 @@
 		<nav class="sitemap">
 			<ul>
 				<li><a href="#subtle-art">The Subtle Art of Poop</a></li>
-				<li><a href="#poop-of-the-day">Poop of the Day</a></li>
+				<li><a href="#daily-poop">Poop of the Day</a></li>
 				<li><a href="#science">The Science of Excrement</a></li>
 				<li><a href="#famous-poopers">Famous Poopers</a></li>
 				<li><a href="#trivia">Expanded Poop Trivia</a></li>
@@ -117,9 +128,11 @@
 			<h3>In Popular Culture</h3>
 			<p>From viral memes to avant-garde gallery pieces, poop has been a recurring motif. Remember the seminal 'poop emoji'? It's now a staple of digital conversation and art installations worldwide.</p>
 		</article>
-		<article id="poop-of-the-day">
+		<article id="daily-poop">
 			<h2>Poop of the Day</h2>
-			<p id="poop-of-the-day">Bristol Type 4: Like a smooth, soft sausage or snake. A timeless classic, for the unoriginal.</p>
+			<div class="potd-display">
+				<p id="poop-of-the-day">Bristol Type 4: Like a smooth, soft sausage or snake. A timeless classic, for the unoriginal.</p>
+			</div>
 		</article>
 		<article id="science">
 			<h2>The Science of Excrement</h2>
@@ -247,55 +260,170 @@
 		</article>
 		<article id="testimonials">
 			<h2>Totally Authentic Testimonials</h2>
-			<p><small><em title="Go on. Hold it. You know you want to.">💡 Tip: long-press any testimonial for a classified quote.</em></small></p>
-			<blockquote>"I visited Cacayfri and my IQ dropped ten points. Worth it." - Some Genius</blockquote>
-			<blockquote>"Finally, a website that speaks to my inner child." - Your Bathroom</blockquote>
-			<blockquote>"If this site were a meal, it'd be a banquet." - Hungry Visitor</blockquote>
-			<blockquote>"This website cured my constipation just from laughing so hard." - A Relieved Reader</blockquote>
-			<blockquote>"I showed this to my therapist. Now I have two therapists." - Anonymous</blockquote>
-			<blockquote>"My life was dull and grey. Then I found Cacayfri. Now my life is dull and brown. An improvement!"</blockquote>
-			<blockquote>"I used to think I was full of crap. Now I know I'm a connoisseur. Thank you, Cacayfri."</blockquote>
+			<p><small><em title="Go on. Hold it. You know you want to.">💡 Long-press any card for a classified quote.</em></small></p>
+			<div class="testimonial-grid">
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★★★</div>
+					<blockquote>“I visited Cacayfri and my IQ dropped ten points. Worth it.”</blockquote>
+					<div class="testimonial-author">— Some Genius</div>
+				</div>
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★★★</div>
+					<blockquote>“Finally, a website that speaks to my inner child.”</blockquote>
+					<div class="testimonial-author">— Your Bathroom</div>
+				</div>
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★★☆</div>
+					<blockquote>“If this site were a meal, it’d be a banquet.”</blockquote>
+					<div class="testimonial-author">— Hungry Visitor</div>
+				</div>
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★★★</div>
+					<blockquote>“This website cured my constipation just from laughing so hard.”</blockquote>
+					<div class="testimonial-author">— A Relieved Reader</div>
+				</div>
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★★★</div>
+					<blockquote>“I showed this to my therapist. Now I have two therapists.”</blockquote>
+					<div class="testimonial-author">— Anonymous</div>
+				</div>
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★★★</div>
+					<blockquote>“My life was dull and grey. Then I found Cacayfri. Now it’s dull and brown. An improvement!”</blockquote>
+					<div class="testimonial-author">— A Convert</div>
+				</div>
+				<div class="testimonial-card">
+					<div class="testimonial-stars">★★★☆☆</div>
+					<blockquote>“I used to think I was full of crap. Now I know I’m a connoisseur.”</blockquote>
+					<div class="testimonial-author">— Self-Aware User</div>
+				</div>
+			</div>
 		</article>
 		<article id="shop">
 			<h2>Cacayfri Shop</h2>
 			<p>Coming soon: merch that will absolutely embarrass you. Stay tuned for poop-themed socks, mugs, and more!</p>
-			<ul>
-				<li title="97% recycled fibers. The other 3%? Don't ask.">Poop socks - $9.99</li>
-				<li title="Dishwasher safe. Probably.">Poop mug - $12.99</li>
-				<li title="Wears out in 3 washes. By design.">Poop T-shirt - $19.99</li>
-				<li title="FDA approval: pending. Very, very pending.">Edible glitter for sparkly results - $29.99</li>
-				<li title="Cancel anytime. We will pretend not to see your cancellation.">"Poop of the Month" subscription box - $49.99/mo</li>
-				<li title="Zero market value. Infinite cultural cachet.">NFTs of famous poops - Priceless</li>
-				<li title="Actual plunger functionality not guaranteed.">The "Executive" Desk Plunger - $79.99</li>
-				<li title="We need a photo of your enemy. No questions asked.">Toilet Paper printed with your enemy's face - $39.99</li>
-				<li title="Includes a blame card for when you definitely didn't.">A "Who Farted?" board game - $24.99</li>
-			</ul>
+			<div class="shop-grid">
+				<div class="shop-item" title="97% recycled fibers. The other 3%? Don't ask.">
+					<div class="shop-emoji">🧦</div>
+					<div class="shop-name">Poop Socks</div>
+					<div class="shop-price">$9.99</div>
+					<span class="shop-tag">Bestseller</span>
+					<button class="shop-btn" onclick="window.showToast('🋒 Added to cart! (Cart doesn\'t actually exist.)')">Add to Cart</button>
+				</div>
+				<div class="shop-item" title="Dishwasher safe. Probably.">
+					<div class="shop-emoji">☕</div>
+					<div class="shop-name">Poop Mug</div>
+					<div class="shop-price">$12.99</div>
+					<span class="shop-tag">New</span>
+					<button class="shop-btn" onclick="window.showToast('🋒 Added! Warning: may cause unsolicited bathroom conversations.')">Add to Cart</button>
+				</div>
+				<div class="shop-item" title="Wears out in 3 washes. By design.">
+					<div class="shop-emoji">👕</div>
+					<div class="shop-name">Poop T-Shirt</div>
+					<div class="shop-price">$19.99</div>
+					<button class="shop-btn" onclick="window.showToast('🋒 Bold choice. Your family will have questions.')">Add to Cart</button>
+				</div>
+				<div class="shop-item" title="FDA approval: pending. Very, very pending.">
+					<div class="shop-emoji">✨</div>
+					<div class="shop-name">Edible Glitter</div>
+					<div class="shop-price">$29.99</div>
+					<span class="shop-tag">Exotic</span>
+					<button class="shop-btn" onclick="window.showToast('🋒 Sparkle mode: activated. Results in 24–48h.')">Add to Cart</button>
+				</div>
+				<div class="shop-item" title="Cancel anytime. We will pretend not to see your cancellation.">
+					<div class="shop-emoji">📦</div>
+					<div class="shop-name">Poop of the Month Box</div>
+					<div class="shop-price">$49.99/mo</div>
+					<span class="shop-tag">Subscription</span>
+					<button class="shop-btn" onclick="window.showToast('🋒 Subscribed for life. No exceptions.')">Subscribe</button>
+				</div>
+				<div class="shop-item" title="Zero market value. Infinite cultural cachet.">
+					<div class="shop-emoji">🎨</div>
+					<div class="shop-name">Poop NFTs</div>
+					<div class="shop-price">Priceless</div>
+					<span class="shop-tag">Collectable</span>
+					<button class="shop-btn" onclick="window.showToast('💠 You now own a JPEG. Congratulations.')">Mint Now</button>
+				</div>
+				<div class="shop-item" title="Actual plunger functionality not guaranteed.">
+					<div class="shop-emoji">🪚</div>
+					<div class="shop-name">Executive Desk Plunger</div>
+					<div class="shop-price">$79.99</div>
+					<span class="shop-tag">Luxury</span>
+					<button class="shop-btn" onclick="window.showToast('🋒 Added. A statement piece for the discerning executive.')">Add to Cart</button>
+				</div>
+				<div class="shop-item" title="We need a photo of your enemy. No questions asked.">
+					<div class="shop-emoji">📸</div>
+					<div class="shop-name">Enemy-Face TP</div>
+					<div class="shop-price">$39.99</div>
+					<span class="shop-tag">Customisable</span>
+					<button class="shop-btn" onclick="window.showToast('😈 We\'ll need a photo. No questions asked.')">Personalise</button>
+				</div>
+				<div class="shop-item" title="Includes a blame card for when you definitely didn't.">
+					<div class="shop-emoji">🎲</div>
+					<div class="shop-name">Who Farted? Board Game</div>
+					<div class="shop-price">$24.99</div>
+					<button class="shop-btn" onclick="window.showToast('🋒 Added! Blame card included.')">Add to Cart</button>
+				</div>
+			</div>
 		</article>
 		<article id="blog">
 			<h2>Cacayfri Blog</h2>
 			<div class="blog-list">
 				<div class="blog-post">
-					<h3>Top 10 Poop Facts You Never Knew</h3>
-					<p>Think you know poop? Think again. We've compiled the most unexpected truths and myths busted.</p>
+					<div class="blog-post-stripe"></div>
+					<div class="blog-post-body">
+						<h3>Top 10 Poop Facts You Never Knew</h3>
+						<p>Think you know poop? Think again. We’ve compiled the most unexpected truths and myths busted.</p>
+					</div>
 				</div>
 				<div class="blog-post">
-					<h3>The Art of Poop Photography</h3>
-					<p>Lighting, angles, and presentation tips to showcase your masterpiece (or misfire) with flair.</p>
+					<div class="blog-post-stripe"></div>
+					<div class="blog-post-body">
+						<h3>The Art of Poop Photography</h3>
+						<p>Lighting, angles, and presentation tips to showcase your masterpiece (or misfire) with flair.</p>
+					</div>
 				</div>
 				<div class="blog-post">
-					<h3>How to Train Your Poop</h3>
-					<p>Learn routines, fiber timing, and hydration hacks to predict your schedule like clockwork.</p>
+					<div class="blog-post-stripe"></div>
+					<div class="blog-post-body">
+						<h3>How to Train Your Poop</h3>
+						<p>Learn routines, fiber timing, and hydration hacks to predict your schedule like clockwork.</p>
+					</div>
 				</div>
 			</div>
 		</article>
 		<article id="events">
 			<h2>Upcoming Events</h2>
-			<ul>
-				<li>International Poop Day - July 17, 2025</li>
-				<li>Poop Art Exhibition - August 1-3, 2025, Amsterdam</li>
-				<li>Virtual Tour of World's Largest Toilet - September 2025</li>
-			</ul>
-			<p>Join our live streams, virtual workshops, and the International Poop Trivia Championship!</p>
+			<div class="timeline">
+				<div class="timeline-item">
+					<div class="timeline-date">July 17, 2026</div>
+					<div class="timeline-content">
+						<h4>International Poop Day</h4>
+						<p>The world unites. For one sacred day, bowel movements are celebrated globally.</p>
+					</div>
+				</div>
+				<div class="timeline-item">
+					<div class="timeline-date">Aug 1–3, 2026 &mdash; Amsterdam</div>
+					<div class="timeline-content">
+						<h4>Poop Art Exhibition</h4>
+						<p>Avant-garde installations, live demonstrations, and a very small gift shop.</p>
+					</div>
+				</div>
+				<div class="timeline-item">
+					<div class="timeline-date">Sept 2026</div>
+					<div class="timeline-content">
+						<h4>Virtual Tour: World’s Largest Toilet</h4>
+						<p>A 90-minute guided tour. Headphones recommended. Strong stomach required.</p>
+					</div>
+				</div>
+				<div class="timeline-item">
+					<div class="timeline-date">Oct 11, 2026</div>
+					<div class="timeline-content">
+						<h4>International Poop Trivia Championship</h4>
+						<p>Online qualifier rounds open now. Previous champions have asked to not be named publicly.</p>
+					</div>
+				</div>
+			</div>
 		</article>
 		<article id="newsletter">
 			<h2>Newsletter Signup</h2>

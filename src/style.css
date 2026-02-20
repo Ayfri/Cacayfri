@@ -1,18 +1,36 @@
 /* Styles for Cacayfri */
 
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Open+Sans:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Open+Sans:wght@400;600&family=Space+Grotesk:wght@300;500;700&display=swap');
 
 :root {
+	/* Colours */
 	--accent-color: #a87e5e;
+	--accent-vivid: #c96a2a;
+	--accent-glow: rgba(168,126,94,0.28);
 	--background-color: #fdf6e3;
-	--footer-background-color: #f4eade;
-	--header-background-color: #f4eade;
+	--footer-bg: #180e06;
+	--footer-text: #ddc9b2;
+	--header-bg: rgba(253,246,227,0.88);
 	--logo-color: #6b4a2f;
 	--text-color: #3d2c1d;
+	--text-muted: #8c7060;
+	--surface: #ffffff;
+	--surface-alt: #fdf0dc;
+	--border: rgba(107,74,47,0.13);
+
+	/* Legacy aliases kept for backward compat */
+	--header-background-color: rgba(253,246,227,0.88);
+	--footer-background-color: #180e06;
+
+	/* Typography */
 	--body-font: 'Open Sans', sans-serif;
 	--heading-font: 'EB Garamond', serif;
-	--box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-	--transition-speed: 0.3s;
-}
+	--ui-font: 'Space Grotesk', sans-serif;
 
-/* All other styles have been migrated to layout.css and components.css */
+	/* Misc */
+	--box-shadow: 0 4px 24px rgba(107,74,47,0.09);
+	--box-shadow-hover: 0 20px 48px rgba(107,74,47,0.18);
+	--transition-speed: 0.3s;
+	--radius: 14px;
+	--radius-sm: 8px;
+}
