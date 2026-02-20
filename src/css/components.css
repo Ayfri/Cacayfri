@@ -154,3 +154,107 @@ nav.sitemap ul li a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Easter egg / troll additions ──────────────────────────── */
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 12px; }
+::-webkit-scrollbar-track { background: var(--background-color); }
+::-webkit-scrollbar-thumb { background: var(--accent-color); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: var(--logo-color); }
+
+/* Animations */
+@keyframes poopSlideIn {
+  from { transform: translateX(130%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+@keyframes poopShake {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  20%       { transform: translateX(-6px) rotate(-2deg); }
+  40%       { transform: translateX(6px)  rotate(2deg); }
+  60%       { transform: translateX(-4px) rotate(-1deg); }
+  80%       { transform: translateX(4px)  rotate(1deg); }
+}
+@keyframes poopBounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+@keyframes poopWiggle {
+  0%, 100% { transform: rotate(-4deg); }
+  50%       { transform: rotate(4deg); }
+}
+@keyframes rainbowCycle {
+  0%   { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+/* Rainbow mode (toggled via right-click menu) */
+body.rainbow-mode {
+  animation: rainbowCycle 3s linear infinite;
+}
+
+/* Custom right-click context menu */
+#troll-ctx .ctx-item {
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(168,126,94,0.2);
+  transition: background 0.15s;
+  font-size: 0.9rem;
+  user-select: none;
+}
+#troll-ctx .ctx-item:last-child { border-bottom: none; }
+#troll-ctx .ctx-item:hover      { background: rgba(168,126,94,0.15); }
+#troll-ctx .ctx-flush           { color: #8b0000; font-weight: 600; }
+
+/* Toast */
+.poop-toast { animation: poopSlideIn 0.35s ease-out; }
+
+/* Secret section (hidden by default) */
+#secret-section { display: none; }
+#secret-section h2 { color: #6b4a2f; }
+
+/* Live visitor badge */
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(76,175,80,0.15);
+  border: 1px solid #4caf50;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.78rem;
+  color: #2e7d32;
+  font-family: var(--body-font);
+  white-space: nowrap;
+}
+.live-badge::before {
+  content: '';
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: #4caf50;
+  animation: poopBounce 1.2s ease-in-out infinite;
+}
+
+/* Logo wiggle on hover */
+.logo:hover { animation: poopWiggle 0.5s ease infinite; }
+
+/* Shop items hover emphasis */
+#shop li {
+  transition: transform 0.2s, color 0.2s;
+  cursor: default;
+}
+#shop li:hover { transform: translateX(6px); color: var(--logo-color); font-weight: 600; }
+
+/* Testimonials: pointer cursor for long-press hint */
+blockquote { cursor: pointer; }
+blockquote:hover { border-left-color: var(--logo-color); }
+
+/* Footer secret hint */
+.footer-hint {
+  font-size: 0.7rem;
+  opacity: 0.4;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+.footer-hint:hover { opacity: 1; color: var(--accent-color); cursor: default; }
