@@ -105,7 +105,7 @@ main { margin: 0 auto; max-width: 1140px; padding: 0 clamp(1rem, 4vw, 2rem); }
 .mascot-stage::before { background: radial-gradient(closest-side, color-mix(in srgb, var(--gilt) 30%, transparent), transparent); content: ''; inset: -10%; position: absolute; z-index: -1; }
 /* The whole <svg> animates (not an inner group): its blur filters are rasterized once and the browser only moves the layer. */
 #mascot { animation: bob 4s ease-in-out infinite; cursor: pointer; filter: drop-shadow(0 22px 22px rgba(60, 30, 10, 0.3)); max-width: 420px; overflow: visible; transform-origin: 50% 100%; width: 100%; will-change: transform; -webkit-tap-highlight-color: transparent; }
-#mascot.squish { animation: squish 0.45s cubic-bezier(0.3, 1.6, 0.5, 1); }
+#mascot.squished { animation: squish 0.45s cubic-bezier(0.3, 1.6, 0.5, 1); }
 .pupil { transition: transform 0.08s linear; }
 .fly { animation: orbit 2.6s linear infinite; fill: var(--ink); transform-box: view-box; transform-origin: 100px 100px; }
 .fly.slow { animation-duration: 4.1s; animation-direction: reverse; }
@@ -190,7 +190,6 @@ canvas { background: linear-gradient(#2d2016, #1a120c); border-radius: 12px; cur
 .shop { display: grid; gap: 1rem; grid-template-columns: repeat(4, 1fr); list-style: none; margin: 0; padding: 0; }
 .shop li { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); display: flex; flex-direction: column; padding: 1.4rem; transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.3s; }
 .shop li:hover { box-shadow: 0 18px 40px rgba(60, 30, 10, 0.16); transform: translateY(-5px) rotate(-0.4deg); }
-.shop-emoji { font-size: 2.4rem; line-height: 1; margin-bottom: 1rem; }
 .shop h4 { font-size: 1.15rem; margin-bottom: 0.4rem; }
 .shop p { color: var(--muted); flex: 1; font-size: 0.88rem; line-height: 1.5; }
 .shop b { font: 500 1.3rem var(--serif); margin-bottom: 0.8rem; }

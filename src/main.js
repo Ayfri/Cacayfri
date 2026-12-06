@@ -10,9 +10,9 @@ document.documentElement.classList.add('js');
 document.getElementById('year').textContent = new Date().getFullYear();
 
 /** Collection: a pedestal showing one item, plus a list to swap it. */
-const list = document.getElementById('bristol');
+const list = document.getElementById('collection');
 const glyph = document.getElementById('exhibit-item');
-const [label, title, text] = ['exhibit-label', 'exhibit-title', 'exhibit-text'].map((id) => document.getElementById(id));
+const [label, title, text] = ['exhibit-caption', 'exhibit-title', 'exhibit-text'].map((id) => document.getElementById(id));
 
 function display(index) {
 	const item = BRISTOL[index];

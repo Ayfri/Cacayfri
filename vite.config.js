@@ -1,6 +1,7 @@
 import { minify as minifyHtml } from 'html-minifier-terser';
 import JavaScriptObfuscator from 'javascript-obfuscator';
 import { defineConfig } from 'vite';
+import { mangleClasses } from './build/mangle-classes.js';
 
 /**
  * Obfuscation settings tuned for a small site: string table (base64) + identifier mangling + light control-flow
@@ -50,6 +51,6 @@ const minifyIndexHtml = () => ({
 });
 
 export default defineConfig({
-	plugins: [minifyIndexHtml(), obfuscate()],
+	plugins: [minifyIndexHtml(), ...(process.env.MANGLE_CLASSES === '0' ? [] : [mangleClasses()]), obfuscate()],
 	build: { cssMinify: 'lightningcss', sourcemap: false },
 });

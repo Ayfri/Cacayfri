@@ -24,13 +24,13 @@ export function initMascot() {
 		for (const p of pupils) p.style.transform = `translate(${dx * k}px, ${dy * k}px)`;
 	}, { passive: true });
 
-	svg.addEventListener('animationend', (e) => { if (e.animationName === 'squish') svg.classList.remove('squish'); });
+	svg.addEventListener('animationend', (e) => { if (e.animationName === 'squish') svg.classList.remove('squished'); });
 
 	svg.addEventListener('click', (e) => {
 		pokes++;
-		svg.classList.remove('squish');
+		svg.classList.remove('squished');
 		void svg.getBoundingClientRect();
-		svg.classList.add('squish');
+		svg.classList.add('squished');
 		plop(260 + Math.random() * 120);
 		if (REACTIONS[pokes]) toast(REACTIONS[pokes], 5000);
 		if (pokes % 10 === 0) burst(e.clientX, e.clientY);

@@ -16,6 +16,7 @@ const sparkle = (e) => {
  */
 const MODES = {
 	demolition: {
+		cls: 'chaos-demolition',
 		form: 'D-1',
 		title: 'Demolition',
 		word: 'demolition',
@@ -49,6 +50,7 @@ const MODES = {
 		},
 	},
 	baroque: {
+		cls: 'chaos-baroque',
 		form: 'B-7',
 		title: 'Renovation',
 		word: 'gold',
@@ -61,6 +63,7 @@ const MODES = {
 		},
 	},
 	intern: {
+		cls: 'chaos-intern',
 		form: 'I-0',
 		title: 'Delegate to the Intern',
 		word: 'intern',
@@ -79,6 +82,7 @@ const MODES = {
 		},
 	},
 	australia: {
+		cls: 'chaos-australia',
 		form: 'A-9',
 		title: 'Relocation',
 		word: 'sydney',
@@ -115,7 +119,7 @@ async function flush() {
 
 function restore(quiet = false) {
 	if (!active) return;
-	root.classList.remove(`chaos-${active}`);
+	root.classList.remove(MODES[active].cls);
 	MODES[active].stop?.();
 	active = null;
 	restoreBtn.hidden = true;
@@ -131,7 +135,7 @@ export function triggerChaos(name) {
 	restore(!wasActive);
 	if (wasActive) return;
 	active = name;
-	root.classList.add(`chaos-${name}`);
+	root.classList.add(MODES[name].cls);
 	MODES[name].start?.();
 	restoreBtn.hidden = false;
 	toast(MODES[name].message, 6000);
@@ -150,11 +154,11 @@ export function unlock(name) {
 
 /** Builds the list of requisition forms inside the Sealed Archive. */
 export function renderRequisitions() {
-	const list = document.getElementById('requisitions');
+	const list = document.getElementById('forms');
 	if (!list) return;
 	list.replaceChildren(...Object.entries(MODES).map(([name, mode]) => {
 		const open = name === 'flush' || unlocked.has(name);
-		const card = Object.assign(document.createElement('div'), { className: `req${open ? '' : ' locked'}` });
+		const card = Object.assign(document.createElement('div'), { className: open ? 'req' : 'req locked' });
 		card.innerHTML = `<p class="req-form">Form ${mode.form}</p><h4>${mode.title}</h4><p>${open ? mode.blurb : `Locked. ${mode.how}`}</p>`;
 		const btn = Object.assign(document.createElement('button'), { type: 'button', className: 'btn', disabled: !open, textContent: active === name ? 'Revoke' : 'Authorise' });
 		btn.onclick = () => triggerChaos(name);
