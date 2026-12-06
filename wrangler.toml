@@ -1,4 +1,6 @@
 name = "cacayfri"
-compatibility_date = "2025-07-05"
+compatibility_date = "2026-12-06"
+account_id = "e1e724857ab7b16c132e0e0ddc4ff122"
 
-assets = { directory = "./dist" }
+[assets]
+directory = "./dist"
