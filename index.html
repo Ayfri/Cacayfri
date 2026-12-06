@@ -3,542 +3,646 @@
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>Cacayfri - The Encyclopedia of Poop</title>
-	<meta name="description" content="Cacayfri is the ultimate troll encyclopedia of poop, featuring trivia, quizzes, user stories, and more ridiculous content." />
-	<meta name="keywords" content="poop, trivia, quiz, encyclopedia, troll site" />
-	<meta name="author" content="Cacayfri Team" />
-	<meta property="og:title" content="Cacayfri - The Encyclopedia of Poop" />
-	<meta property="og:description" content="Dive into Cacayfri for daily poop trivia, quizzes, and unforgettable crapper content." />
+	<title>Cacayfri - Institute for the Advancement of Number Two</title>
+	<meta name="description" content="The Cacayfri Institute, founded in 1743 (retroactively). Accredited by one notary in Lyon. Specimens, official assessments, a gift shop and a legally binding cookie banner." />
+	<meta name="author" content="Ayfri" />
+	<meta name="theme-color" content="#f5eee0" />
+	<meta property="og:title" content="Cacayfri - Institute for the Advancement of Number Two" />
+	<meta property="og:description" content="Founded in 1743 (retroactively). Accredited by one notary in Lyon." />
 	<meta property="og:type" content="website" />
-	<link rel="stylesheet" href="/src/style.css" />
-	<link rel="stylesheet" href="/src/css/layout.css" />
-	<link rel="stylesheet" href="/src/css/components.css" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link rel="icon" id="favicon" type="image/svg+xml" href="/favicon.svg" />
 	<script type="module" src="/src/main.js"></script>
 </head>
 <body>
-	<header>
-		<div class="ticker-bar" aria-hidden="true">
-			<span class="ticker-inner">
-				💩 BREAKING: Scientists confirm poop is still brown — full report at 11 &nbsp;| 
-				💩 EXCLUSIVE: Wombat cubes defy Euclidean geometry; experts baffled &nbsp;| 
-				💩 LOCAL MAN achieves three consecutive Bristol Type 4s; remains humble &nbsp;| 
-				💩 ALERT: International Poop Day tickets selling fast — do not miss &nbsp;| 
-				💩 DEVELOPING: Study confirms 1 in 1 people poops regularly &nbsp;| 
-				💩 MARKETS: Poop futures up 4.2% on spicy food season outlook &nbsp;| 
-				💩 HOT TAKE: Is your poop trying to tell you something? We asked 12 raccoons &nbsp;| 
-			</span>
+	<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+		<defs>
+			<linearGradient id="tier" x1="0.25" y1="0" x2="0.7" y2="1">
+				<stop offset="0" stop-color="#c58d5d" />
+				<stop offset="0.3" stop-color="#966037" />
+				<stop offset="0.7" stop-color="#65401f" />
+				<stop offset="1" stop-color="#3a210e" />
+			</linearGradient>
+			<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+				<stop offset="0" stop-color="#ffe6c4" stop-opacity="0.9" />
+				<stop offset="0.35" stop-color="#ffe6c4" stop-opacity="0" />
+			</linearGradient>
+			<radialGradient id="shine" cx="50%" cy="50%" r="50%">
+				<stop offset="0" stop-color="#fff" stop-opacity="0.75" />
+				<stop offset="1" stop-color="#fff" stop-opacity="0" />
+			</radialGradient>
+			<radialGradient id="sphere" cx="0.35" cy="0.3" r="0.85">
+				<stop offset="0" stop-color="#c8935f" />
+				<stop offset="0.45" stop-color="#85552e" />
+				<stop offset="1" stop-color="#3b200d" />
+			</radialGradient>
+			<linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+				<stop offset="0" stop-color="#b98456" />
+				<stop offset="0.4" stop-color="#85552e" />
+				<stop offset="1" stop-color="#3a210e" />
+			</linearGradient>
+			<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+				<stop offset="0" stop-color="#f8e6ab" />
+				<stop offset="0.45" stop-color="#cba548" />
+				<stop offset="1" stop-color="#7b5816" />
+			</linearGradient>
+			<linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+				<stop offset="0" stop-color="#4d2c13" />
+				<stop offset="1" stop-color="#150a03" />
+			</linearGradient>
+			<radialGradient id="sclera" cx="0.4" cy="0.35" r="0.8">
+				<stop offset="0" stop-color="#fff" />
+				<stop offset="0.7" stop-color="#f5eee3" />
+				<stop offset="1" stop-color="#d4c8b6" />
+			</radialGradient>
+			<radialGradient id="iris" cx="0.4" cy="0.35" r="0.8">
+				<stop offset="0" stop-color="#d7993f" />
+				<stop offset="0.5" stop-color="#7b4a1b" />
+				<stop offset="1" stop-color="#2b1507" />
+			</radialGradient>
+			<radialGradient id="glass" cx="0.35" cy="0.3" r="0.9">
+				<stop offset="0" stop-color="#fff" stop-opacity="0.4" />
+				<stop offset="1" stop-color="#cfe8ee" stop-opacity="0.08" />
+			</radialGradient>
+			<linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1">
+				<stop offset="0" stop-color="#e9e0cf" />
+				<stop offset="1" stop-color="#b9ac96" />
+			</linearGradient>
+			<radialGradient id="spot" cx="0.5" cy="0.85" r="0.75">
+				<stop offset="0" stop-color="#fff7e2" stop-opacity="0.95" />
+				<stop offset="1" stop-color="#fff7e2" stop-opacity="0" />
+			</radialGradient>
+			<filter id="soft" x="-50%" y="-150%" width="200%" height="400%"><feGaussianBlur stdDeviation="1.6" /></filter>
+			<filter id="blur2" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="2.2" /></filter>
+			<filter id="blur3" x="-40%" y="-100%" width="180%" height="300%"><feGaussianBlur stdDeviation="3.6" /></filter>
+			<filter id="grain" x="0" y="0" width="100%" height="100%">
+				<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" />
+				<feColorMatrix values="0 0 0 0 0.17  0 0 0 0 0.08  0 0 0 0 0.03  1.9 0 0 0 -0.72" />
+			</filter>
+
+			
+		</defs>
+
+		<defs>
+<path id="m-t1" d="M42 185.5C28 184.5 20.5 175 21.5 158C22.5 140 28 126 40 119C58 109 142 108 160 117C172 124 179.5 140 179 158.5C178.5 175 170 184.5 156 186C120 188.5 78 188.5 42 185.5Z"/>
+<path id="m-t2" transform="translate(2 0) rotate(1.5 100 102)" d="M54 121.5C40 120.5 33 111 37 100C40 89 52 82 72 79.5C92 77 116 77 135 80.5C153 84 165 95 163 108C162 117 153 122.5 140 123.5C112 125.5 80 125 54 121.5Z"/>
+<path id="m-t3" transform="translate(-3 0) rotate(-3 100 72)" d="M68 88C56 86 52 77 57 69C62 60 74 55 90 54C106 53 124 54 134 59C146 65 150 76 143 83C138 88 128 90 116 90C100 91 82 90 68 88Z"/>
+<path id="m-t4" transform="translate(2 0) rotate(3 100 50)" d="M74 64C68 57 70 46 80 41C88 37 95 33 96 26C96.5 21 94.5 17 91 14.5C99 14 108 18 113 25C118 32 126 38 129 47C132 57 126 65 112 67C98 69 82 68 74 64Z"/>
+<path id="m-wing" d="M100 162.5C94 159 86 159.5 78 162C70 164.3 63 164.8 58.5 161.5C54.5 159 54 154 57 152.5C59 151.5 61 152.5 61 154.5C62 150 58 146.5 53.5 147C47 147.5 43.5 153 45 158.5C46.5 164.5 53 169 62 170.5C74 172.5 88 173 96 170.5C98.5 169.7 100 168.5 100 167.5Z"/>
+<path id="m-lens" d="M59 137C59 135 61 134 64 134L94 134C97 134 98.5 135.5 98 138.5L96 156C95.3 162 91.5 165.5 86 165.5L72 165.5C66 165.5 62 162.5 61 157Z"/>
+<g id="m-wingset" fill="none" stroke-linecap="round">
+<use href="#m-wing" fill="url(#m-stache)" stroke="#120602" stroke-width=".5"/>
+<path d="M96.5 162.8C91 160.4 84.5 161 78.5 163.3C71.5 165.6 64.5 166.2 59.5 163.6" stroke="#c08a5e" stroke-width="1.1" opacity=".75"/>
+<path d="M58 157.5C57.5 155 58.2 153.6 59.4 153.2M47 158C46 152.5 49.5 148.8 54 148.6" stroke="#c08a5e" stroke-width=".8" opacity=".7"/>
+<path d="M95 166C87 164.5 78 166 68 167M93.5 168.8C85 168 76 169.6 64 168.8M49 160C51 164 55 166.5 60 167.2" stroke="#0a0301" stroke-width=".55" opacity=".85"/>
+<path d="M90 163.4C84 162.6 78 164.2 72 166" stroke="#7a4a2c" stroke-width=".5" opacity=".8"/>
+</g>
+<clipPath id="m-c1"><use href="#m-t1"/></clipPath>
+<clipPath id="m-c2"><use href="#m-t2"/></clipPath>
+<clipPath id="m-c3"><use href="#m-t3"/></clipPath>
+<clipPath id="m-c4"><use href="#m-t4"/></clipPath>
+<clipPath id="m-cb"><use href="#m-t1"/><use href="#m-t2"/><use href="#m-t3"/><use href="#m-t4"/></clipPath>
+<clipPath id="m-ce-l"><ellipse cx="78" cy="150" rx="14" ry="14.5"/></clipPath>
+<clipPath id="m-ce-r"><ellipse cx="122" cy="150" rx="14" ry="14.5"/></clipPath>
+<clipPath id="m-cmono"><circle cx="122" cy="150" r="16"/></clipPath>
+<clipPath id="m-clens"><use href="#m-lens"/><use href="#m-lens" transform="translate(200 0) scale(-1 1)"/></clipPath>
+<radialGradient id="m-base" cx=".36" cy=".28" r=".85" fx=".3" fy=".2">
+<stop offset="0" stop-color="#c38552"/><stop offset=".28" stop-color="#9b5d33"/><stop offset=".6" stop-color="#6f3d1f"/><stop offset=".85" stop-color="#4a2512"/><stop offset="1" stop-color="#331809"/>
+</radialGradient>
+<linearGradient id="m-core" x1="0" y1="0" x2="0" y2="1">
+<stop offset=".5" stop-color="#1a0a03" stop-opacity="0"/><stop offset="1" stop-color="#1a0a03" stop-opacity=".5"/>
+</linearGradient>
+<linearGradient id="m-bounce" x1="0" y1="0" x2="0" y2="1">
+<stop offset=".65" stop-color="#e9894a" stop-opacity="0"/><stop offset="1" stop-color="#ffa060"/>
+</linearGradient>
+<linearGradient id="m-rim" x1="0" y1="1" x2="1" y2="0">
+<stop offset=".5" stop-color="#ffd2a2" stop-opacity="0"/><stop offset=".8" stop-color="#ffd2a2" stop-opacity=".75"/><stop offset="1" stop-color="#fff0dc"/>
+</linearGradient>
+<radialGradient id="m-sclera" cx=".42" cy=".38" r=".7">
+<stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f7efe6"/><stop offset="1" stop-color="#d6c2ae"/>
+</radialGradient>
+<radialGradient id="m-iris" cx=".45" cy=".55" r=".55">
+<stop offset="0" stop-color="#f0b443"/><stop offset=".55" stop-color="#b8701f"/><stop offset="1" stop-color="#5a2e0c"/>
+</radialGradient>
+<linearGradient id="m-lid" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a7663b"/><stop offset="1" stop-color="#7a4424"/>
+</linearGradient>
+<linearGradient id="m-stache" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6e4024"/><stop offset=".45" stop-color="#2e150a"/><stop offset="1" stop-color="#120702"/>
+</linearGradient>
+<linearGradient id="m-gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#fff6c4"/><stop offset=".25" stop-color="#f4c64a"/><stop offset=".55" stop-color="#c18a1c"/><stop offset=".8" stop-color="#8a5a0c"/><stop offset="1" stop-color="#f0c050"/>
+</linearGradient>
+<linearGradient id="m-glass" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#eaf6ff" stop-opacity=".12"/><stop offset="1" stop-color="#bcd8ee" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="m-lensg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2f3946"/><stop offset=".5" stop-color="#11161c"/><stop offset="1" stop-color="#040506"/>
+</linearGradient>
+<radialGradient id="m-ruby" cx=".35" cy=".3" r=".75">
+<stop offset="0" stop-color="#ffb3b8"/><stop offset=".35" stop-color="#e0283a"/><stop offset="1" stop-color="#6a0612"/>
+</radialGradient>
+<radialGradient id="m-sapph" cx=".35" cy=".3" r=".75">
+<stop offset="0" stop-color="#bfe0ff"/><stop offset=".35" stop-color="#2d6fe0"/><stop offset="1" stop-color="#0b2266"/>
+</radialGradient>
+<radialGradient id="m-hat" cx=".32" cy=".25" r=".9" fx=".28" fy=".2">
+<stop offset="0" stop-color="#fff7b0"/><stop offset=".3" stop-color="#ffd52a"/><stop offset=".75" stop-color="#e09c00"/><stop offset="1" stop-color="#9a6200"/>
+</radialGradient>
+<linearGradient id="m-brim" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffe14a"/><stop offset="1" stop-color="#b87800"/>
+</linearGradient>
+<filter id="m-b1" filterUnits="userSpaceOnUse" x="-60" y="-60" width="320" height="320"><feGaussianBlur stdDeviation=".7"/></filter>
+<filter id="m-b2" filterUnits="userSpaceOnUse" x="-60" y="-60" width="320" height="320"><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="m-b3" filterUnits="userSpaceOnUse" x="-60" y="-60" width="320" height="320"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="m-grain" filterUnits="userSpaceOnUse" x="0" y="0" width="200" height="200">
+<feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="7"/>
+<feColorMatrix values="0 0 0 0 .1 0 0 0 0 .04 0 0 0 0 .01 1.6 0 0 0 -.88"/>
+</filter>
+<filter id="m-grain2" filterUnits="userSpaceOnUse" x="0" y="0" width="200" height="200">
+<feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="21"/>
+<feColorMatrix values="0 0 0 0 1 0 0 0 0 .85 0 0 0 0 .7 2 0 0 0 -1.15"/>
+</filter>
+<g id="m-body">
+<use href="#m-t1" fill="url(#m-base)"/>
+<g clip-path="url(#m-c1)">
+<use href="#m-t1" fill="url(#m-core)"/>
+<use href="#m-t2" transform="translate(1.5 4.5)" fill="#1a0903" opacity=".6" filter="url(#m-b3)"/>
+<use href="#m-t1" fill="none" stroke="url(#m-bounce)" stroke-width="8" opacity=".8" filter="url(#m-b2)"/>
+<use href="#m-t1" fill="none" stroke="url(#m-rim)" stroke-width="4" filter="url(#m-b1)"/>
+<path d="M27 162C26 147 35 135 51 129C43 137 37 147 34 161Z" fill="#fff4e6" opacity=".28" filter="url(#m-b2)"/>
+<path d="M32 151C34 143.5 38.5 138 44.5 134.5C41 139 38 144 35.5 151.5Z" fill="#fff8ee" opacity=".85"/>
+</g>
+<use href="#m-t1" fill="none" stroke="#2a1208" stroke-opacity=".8" stroke-width="1.1"/>
+
+<use href="#m-t2" fill="url(#m-base)"/>
+<g clip-path="url(#m-c2)">
+<use href="#m-t2" fill="url(#m-core)"/>
+<use href="#m-t3" transform="translate(1.5 4)" fill="#1a0903" opacity=".6" filter="url(#m-b3)"/>
+<use href="#m-t2" fill="none" stroke="url(#m-bounce)" stroke-width="7" opacity=".75" filter="url(#m-b2)"/>
+<use href="#m-t2" fill="none" stroke="url(#m-rim)" stroke-width="4" filter="url(#m-b1)"/>
+<path d="M40 111C39 99 47 91 61 87C53 93 47 101 46 111Z" fill="#fff4e6" opacity=".3" filter="url(#m-b2)"/>
+<path d="M45 103C47 97 51 93 56.5 90.5C53 94 50 98 48 104Z" fill="#fff8ee" opacity=".85"/>
+<path d="M62 99C78 95.5 100 94.5 122 96C104 96.8 82 97.8 64 100.8Z" fill="#fff4e6" opacity=".3" filter="url(#m-b1)"/>
+</g>
+<use href="#m-t2" fill="none" stroke="#2a1208" stroke-opacity=".8" stroke-width="1.1"/>
+
+<use href="#m-t3" fill="url(#m-base)"/>
+<g clip-path="url(#m-c3)">
+<use href="#m-t3" fill="url(#m-core)"/>
+<use href="#m-t4" transform="translate(1 3.5)" fill="#1a0903" opacity=".6" filter="url(#m-b3)"/>
+<use href="#m-t3" fill="none" stroke="url(#m-bounce)" stroke-width="7" opacity=".75" filter="url(#m-b2)"/>
+<use href="#m-t3" fill="none" stroke="url(#m-rim)" stroke-width="4" filter="url(#m-b1)"/>
+<path d="M58 79C58 68 66 60 79 57C71 62 65 69 64 79Z" fill="#fff4e6" opacity=".3" filter="url(#m-b2)"/>
+<path d="M62 72C64 66 68 62 73.5 59.5C70 63 67 67 65 73Z" fill="#fff8ee" opacity=".85"/>
+<path d="M74 78C88 74.5 106 73.5 126 75C108 75.8 90 76.8 76 79.8Z" fill="#fff4e6" opacity=".3" filter="url(#m-b1)"/>
+</g>
+<use href="#m-t3" fill="none" stroke="#2a1208" stroke-opacity=".8" stroke-width="1.1"/>
+
+<use href="#m-t4" fill="url(#m-base)"/>
+<g clip-path="url(#m-c4)">
+<use href="#m-t4" fill="url(#m-core)"/>
+<path d="M70 63C86 61 110 53 129 40" fill="none" stroke="#1d0b04" stroke-width="3.5" opacity=".5" filter="url(#m-b1)"/>
+<path d="M72 59C88 57 108 49.5 125 37" fill="none" stroke="#f2b37c" stroke-width="1" opacity=".4" filter="url(#m-b1)"/>
+<use href="#m-t4" fill="none" stroke="url(#m-bounce)" stroke-width="6" opacity=".6" filter="url(#m-b2)"/>
+<use href="#m-t4" fill="none" stroke="url(#m-rim)" stroke-width="4" filter="url(#m-b1)"/>
+<path d="M77 59C75 50 80 43 89 39C84 45 82 51 83 59Z" fill="#fff4e6" opacity=".3" filter="url(#m-b2)"/>
+<path d="M81.5 51C82.5 46 85.5 42.5 90 40.2C87.5 43 85.5 47 84.5 51.5Z" fill="#fff8ee" opacity=".85"/>
+<path d="M93.5 19C97 17.8 101 18.6 104.5 21.2C101 20.8 97.5 20.6 94.5 21.2Z" fill="#fff8ee" opacity=".7"/>
+</g>
+<use href="#m-t4" fill="none" stroke="#2a1208" stroke-opacity=".8" stroke-width="1.1"/>
+
+<g clip-path="url(#m-cb)">
+<rect width="200" height="200" filter="url(#m-grain)" opacity=".45"/>
+<rect width="200" height="200" filter="url(#m-grain2)" opacity=".12"/>
+</g>
+</g>
+</defs>
+		<symbol id="tiers" viewBox="0 0 200 200"><use href="#m-body" /></symbol>
+
+		<symbol id="director" viewBox="0 0 200 200"><use href="#m-body" /><use href="#m-face" /></symbol>
+		<symbol id="p-cube" viewBox="0 0 40 40">
+			<g stroke="#2a1407" stroke-opacity=".5" stroke-width="1" stroke-linejoin="round">
+				<path d="M20 4 L36 12 L20 20 L4 12Z" fill="#b98456" /><path d="M4 12 L20 20 V38 L4 30Z" fill="#85552e" /><path d="M36 12 L20 20 V38 L36 30Z" fill="#5e3b1d" />
+			</g>
+		</symbol>
+		<symbol id="p-drop" viewBox="0 0 32 32">
+			<defs><linearGradient id="drop-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe6f5" /><stop offset="1" stop-color="#3b8fc0" /></linearGradient></defs>
+			<path d="M16 3 C21 11 26 16 26 22 a10 10 0 0 1 -20 0 C6 16 11 11 16 3Z" fill="url(#drop-g)" stroke="#2b6f9a" stroke-width="1" />
+			<path d="M10.5 21 a5.6 5.6 0 0 0 3.4 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity=".85" />
+		</symbol>
+		<symbol id="p-star" viewBox="0 0 40 40">
+			<path d="M20 3 L25 14.5 L37.5 16 L28.2 24.5 L30.8 37 L20 30.7 L9.2 37 L11.8 24.5 L2.5 16 L15 14.5Z" fill="url(#gold)" stroke="#7b5816" stroke-width="1" stroke-linejoin="round" />
+		</symbol>
+	</svg>
+
+	<div class="gazette" aria-hidden="true">
+		<div class="gazette-track">
+			<span>Municipal council votes 7-2 to rename Tuesday "Gary"</span>
+			<span>Man apologises to his own colon at press conference, colon declines to comment</span>
+			<span>Heritage committee classifies local puddle as national treasure, puddle unaware</span>
+			<span>Minute of silence observed for the minute of noise held yesterday</span>
+			<span>Study: 100% of respondents were present when it happened</span>
+			<span>Mayor of Lyon "deeply neutral" on the matter</span>
+			<span>GTA 6 is finally out after two delays, the Institute announces its own release for 2043 "to stay in fashion"</span>
+			<span>Institute declares the number between six and seven "a matter of opinion", students in the front row respond with a see-saw hand motion</span>
+			<span>Gordon Ramsay gets a Hollywood star, asks the pavement if it is raw</span>
+			<span>Muk and Grimer open a joint account, cite "creative differences" with Weezing</span>
+			<span>Gordon Ramsay inspects the Institute's kitchen. The Institute has no kitchen. He finds it anyway. Verdict: "RAW"</span>
+			<span>Man digs straight down in Minecraft for 400 hours, reaches the Institute, is hired as a floor</span>
+			<span>Local notary stamps another thing, nobody knows what</span>
 		</div>
-		<div class="header-top">
-			<svg class="logo" viewBox="-2 -6 68 80" xmlns="http://www.w3.org/2000/svg">
-				<defs>
-					<!-- Main radial gradient: bright top-left → dark bottom-right -->
-					<radialGradient id="poopGrad" cx="28" cy="16" r="54" gradientUnits="userSpaceOnUse">
-						<stop offset="0%"   stop-color="#d4a46a"/>
-						<stop offset="48%"  stop-color="#8b5530"/>
-						<stop offset="100%" stop-color="#3c1c08"/>
-					</radialGradient>
-					<!-- Rim-light gradient for inner tier highlights -->
-					<radialGradient id="shineGrad" cx="50%" cy="50%" r="50%">
-						<stop offset="0%"   stop-color="#fff" stop-opacity="0.55"/>
-						<stop offset="100%" stop-color="#fff" stop-opacity="0"/>
-					</radialGradient>
-				</defs>
+	</div>
 
-				<!-- Drop shadow -->
-				<ellipse cx="32" cy="70" rx="22" ry="3.5" fill="#00000020"/>
-
-				<!-- SWIRL TIP — drawn first so the top tier sits on top of its base -->
-				<path d="M32,21 C33,14 42,11 42,6 C42,2 37,-1 32,1 C27,3 26.5,9 30,12.5"
-					fill="none" stroke="#6b4a2f" stroke-width="9.5" stroke-linecap="round"/>
-				<!-- Swirl highlight -->
-				<path d="M32,21 C33,14 41,11 41,7 C41,4 38,2 34,3"
-					fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="3.5" stroke-linecap="round"/>
-
-				<!-- UPPER TIER -->
-				<path d="M19,33 C19,23 22,19 32,19 C42,19 45,23 45,33 C45,40 42,43 32,43 C22,43 19,40 19,33 Z" fill="url(#poopGrad)"/>
-				<!-- Upper tier crease -->
-				<path d="M20,38 Q32,35.5 44,38" fill="none" stroke="#3c1c08" stroke-width="1.1" opacity="0.28"/>
-				<!-- Upper tier shine -->
-				<ellipse cx="25" cy="27" rx="4.5" ry="2.2" fill="url(#shineGrad)" opacity="0.85"/>
-
-				<!-- MIDDLE TIER -->
-				<path d="M13,45 C13,35 17,31 32,31 C47,31 51,35 51,45 C51,52 47,55 32,55 C17,55 13,52 13,45 Z" fill="url(#poopGrad)"/>
-				<!-- Middle tier crease -->
-				<path d="M14,50 Q32,47.5 50,50" fill="none" stroke="#3c1c08" stroke-width="1.1" opacity="0.3"/>
-				<!-- Middle tier shine -->
-				<ellipse cx="22" cy="38.5" rx="6" ry="2.8" fill="url(#shineGrad)" opacity="0.8"/>
-
-				<!-- BOTTOM TIER -->
-				<path d="M7,58 C7,48 13,44 32,44 C51,44 57,48 57,58 C57,65.5 50,69 32,69 C14,69 7,65.5 7,58 Z" fill="url(#poopGrad)"/>
-				<!-- Bottom tier shine -->
-				<ellipse cx="20" cy="51.5" rx="8" ry="3.5" fill="url(#shineGrad)" opacity="0.75"/>
-
-				<!-- FACE — Eyes (white + pupil + shine) -->
-				<circle cx="24.5" cy="57" r="4.2" fill="white"/>
-				<circle cx="39.5" cy="57" r="4.2" fill="white"/>
-				<circle cx="25.4" cy="57.6" r="2.2" fill="#140804"/>
-				<circle cx="40.4" cy="57.6" r="2.2" fill="#140804"/>
-				<circle cx="26.2" cy="56.7" r="0.78" fill="white"/>
-				<circle cx="41.2" cy="56.7" r="0.78" fill="white"/>
-
-				<!-- Smile -->
-				<path d="M23,63.5 Q32,69.5 41,63.5" fill="none" stroke="#140804" stroke-width="2.3" stroke-linecap="round"/>
-
-				<!-- Blush cheeks -->
-				<ellipse cx="19.5" cy="61.5" rx="3.5" ry="2.1" fill="#e06040" opacity="0.28"/>
-				<ellipse cx="44.5" cy="61.5" rx="3.5" ry="2.1" fill="#e06040" opacity="0.28"/>
-
-				<!-- SMELL SQUIGGLES -->
-				<path d="M10,4 C12,2 14,4 12,6 C10,8 12,10 14,8"   fill="none" stroke="#b8aa98" stroke-width="1.9" stroke-linecap="round" opacity="0.62"/>
-				<path d="M50,1 C52,-1 54,1 52,3 C50,5 52,7 54,5"   fill="none" stroke="#b8aa98" stroke-width="1.9" stroke-linecap="round" opacity="0.62"/>
-			</svg>
-			<div class="title-group">
-				<h1 title="Say it out loud: Ca-ca-y-fri. You're welcome.">Cacayfri</h1>
-				<p>The encyclopedia that's full of crap.</p>
-				<span class="live-badge" title="Totally real. We have sensors."><span id="live-visitors">…</span> live visitors right now</span>
-			</div>
-		</div>
-		<nav class="sitemap">
-			<ul>
-				<li><a href="#subtle-art">The Subtle Art of Poop</a></li>
-				<li><a href="#daily-poop">Poop of the Day</a></li>
-				<li><a href="#science">The Science of Excrement</a></li>
-				<li><a href="#famous-poopers">Famous Poopers</a></li>
-				<li><a href="#trivia">Expanded Poop Trivia</a></li>
-				<li><a href="#philosophy">Philosophical Questions</a></li>
-				<li><a href="#quiz">Cacayfri Poop Quiz</a></li>
-				<li><a href="#submissions">User Submissions</a></li>
-				<li><a href="#testimonials">Totally Authentic Testimonials</a></li>
-				<li><a href="#shop">Cacayfri Shop</a></li>
-				<li><a href="#blog">Cacayfri Blog</a></li>
-				<li><a href="#events">Upcoming Events</a></li>
-				<li><a href="#newsletter">Newsletter Signup</a></li>
-				<li><a href="#faqs">Frequently Asked Questions</a></li>
-				<li><a href="#contact">Contact Us</a></li>
-				<li><a href="#expert-interviews">Expert Interviews</a></li>
-			</ul>
+	<header class="nav">
+		<a class="brand" href="#top" aria-label="Cacayfri Institute, back to top">
+			<svg viewBox="0 0 200 200" width="36" height="36" aria-hidden="true"><use href="#director" /></svg>
+			<span>Cacayfri</span>
+		</a>
+		<nav aria-label="Sections">
+			<a href="#specimens">Collection</a>
+			<a href="#science">Research</a>
+			<a href="#games">Assessments</a>
+			<a href="#shop">Boutique</a>
+			<a href="#voices">Testimony</a>
+			<a href="#faq">Inquiries</a>
+			<a href="#contact">Contact</a>
 		</nav>
+		<div class="nav-tools">
+			<button class="chip" id="cart-btn" type="button" title="Your cart is empty. It has always been empty.">Basket <b id="cart-count">0</b></button>
+			<button class="chip" id="theme-btn" type="button" aria-pressed="false" title="Switch the lights">Night soil</button>
+		</div>
 	</header>
-	<main>
-		<article id="subtle-art" title="💡 Double-click this article for a surprise.">
-			<h2>The Subtle Art of Poop</h2>
-			<p>Since the dawn of time, humanity has had a complex relationship with its own creations. Among them, the most humble, the most natural, and yet the most reviled: poop. Here at Cacayfri, we pay tribute to this daily work of art, exploring its most surprising facets and, dare we say, philosophical implications. You're welcome.</p>
-			<h3>Historical Perspectives</h3>
-			<p>Archaeological digs reveal ancient latrines and coprolites, showing that humans studied and even collected their excrement tens of thousands of years ago. Poop shaped rituals, medicine, and diet.</p>
-			<h3>In Popular Culture</h3>
-			<p>From viral memes to avant-garde gallery pieces, poop has been a recurring motif. Remember the seminal 'poop emoji'? It's now a staple of digital conversation and art installations worldwide.</p>
-		</article>
-		<article id="daily-poop">
-			<h2>Poop of the Day</h2>
-			<div class="potd-display">
-				<p id="poop-of-the-day">Bristol Type 4: Like a smooth, soft sausage or snake. A timeless classic, for the unoriginal.</p>
+
+	<main id="top">
+		<section class="hero">
+			<div class="hero-copy">
+				<p class="eyebrow">Est. 1743 (retroactively) &middot; <span id="live-visitors">...</span> persons currently in the building</p>
+				<h1>The Institute for the Advancement of <em>Number Two.</em></h1>
+				<p class="lede">An independent, taxpayer-adjacent body that has taken the matter extremely seriously since before it was founded. Accredited by one (1) notary in Lyon.</p>
+				<div class="hero-actions">
+					<a class="btn" href="#games">Take an official assessment</a>
+					<a class="btn ghost" href="#specimens">Visit the collection</a>
+				</div>
+				<p class="motto">Ex Fimo, Scientia <small>(From dung, knowledge. Our lawyer asked us to say "roughly".)</small></p>
 			</div>
-		</article>
-		<article id="science">
-			<h2>The Science of Excrement</h2>
-			<p>Did you know that your gut flora is actually a bustling metropolis of bacteria? It works tirelessly to break down food, synthesize vitamins, and create the final masterpiece you contribute to daily. Talk about a productive ecosystem!</p>
-			<ul>
-				<li>98% Water: The secret to smooth operations.</li>
-				<li>2% Solids: Fiber, bacteria, undigested food, and mystery.</li>
+			<figure class="mascot-stage">
+				<svg id="mascot" viewBox="0 0 200 200" role="img" aria-label="The Director of the Institute, a smug poop with a monocle and a magnificent moustache. Clickable.">
+					<ellipse cx="100" cy="190" rx="84" ry="8" fill="#1c0e04" opacity="0.38" filter="url(#blur3)" />
+					<g class="fly"><g transform="translate(100 14)"><ellipse rx="2.4" ry="1.5" fill="#1d1109" /><ellipse cx="-.6" cy="-2" rx="2.6" ry="1" fill="#fff" opacity="0.6" transform="rotate(-25 -.6 -2)" /><ellipse cx=".8" cy="-2" rx="2.6" ry="1" fill="#fff" opacity="0.6" transform="rotate(25 .8 -2)" /></g></g>
+					<g class="fly slow"><g transform="translate(100 30) scale(.8)"><ellipse rx="2.4" ry="1.5" fill="#1d1109" /><ellipse cx="-.6" cy="-2" rx="2.6" ry="1" fill="#fff" opacity="0.6" transform="rotate(-25 -.6 -2)" /><ellipse cx=".8" cy="-2" rx="2.6" ry="1" fill="#fff" opacity="0.6" transform="rotate(25 .8 -2)" /></g></g>
+					<use href="#m-body" />
+<g id="m-face">
+<ellipse cx="45" cy="166" rx="9" ry="5" fill="#ff8a70" opacity=".38" filter="url(#m-b2)"/>
+<ellipse cx="155" cy="165" rx="9" ry="5" fill="#ff8a70" opacity=".38" filter="url(#m-b2)"/>
+<ellipse cx="78" cy="150.5" rx="16.5" ry="17" fill="#2a1208" opacity=".45" filter="url(#m-b2)"/>
+<ellipse cx="122" cy="150.5" rx="16.5" ry="17" fill="#2a1208" opacity=".45" filter="url(#m-b2)"/>
+
+<g clip-path="url(#m-ce-l)">
+<ellipse cx="78" cy="150" rx="14" ry="14.5" fill="url(#m-sclera)"/>
+<g id="m-pupil-l" class="pupil">
+<circle cx="78" cy="150" r="7" fill="url(#m-iris)" stroke="#2a1406" stroke-width=".9"/>
+<circle cx="78" cy="150" r="3.6" fill="#0d0603"/>
+<circle cx="75.4" cy="147.4" r="1.7" fill="#fff"/>
+<circle cx="80.5" cy="152.3" r=".8" fill="#fff" opacity=".8"/>
+</g>
+<path d="M58 131L98 131L98 143.5C90 146 84 146.8 78 146.8C70 146.8 64 146 58 144Z" fill="#1a0903" opacity=".35" filter="url(#m-b1)"/>
+<path d="M58 128L98 128L98 141C90 143.5 84 144.3 78 144.3C70 144.3 64 143.6 58 141.5Z" fill="url(#m-lid)"/>
+<path d="M58 168L98 168L98 162.5C90 160.8 84 160.2 78 160.4C72 160.6 66 161.4 58 163Z" fill="url(#m-lid)"/>
+</g>
+<g clip-path="url(#m-ce-r)">
+<ellipse cx="122" cy="150" rx="14" ry="14.5" fill="url(#m-sclera)"/>
+<g id="m-pupil-r" class="pupil">
+<circle cx="122" cy="150" r="7" fill="url(#m-iris)" stroke="#2a1406" stroke-width=".9"/>
+<circle cx="122" cy="150" r="3.6" fill="#0d0603"/>
+<circle cx="119.4" cy="147.4" r="1.7" fill="#fff"/>
+<circle cx="124.5" cy="152.3" r=".8" fill="#fff" opacity=".8"/>
+</g>
+<path d="M102 131L142 131L142 144C136 147 130 148 122 148C114 148 108 147 102 145Z" fill="#1a0903" opacity=".35" filter="url(#m-b1)"/>
+<path d="M102 128L142 128L142 141.5C136 144.5 130 145.5 122 145.5C114 145.5 108 144.5 102 142.5Z" fill="url(#m-lid)"/>
+<path d="M102 168L142 168L142 163C136 161.3 130 160.6 122 160.6C116 160.6 110 161.4 102 163Z" fill="url(#m-lid)"/>
+</g>
+<ellipse cx="78" cy="150" rx="14" ry="14.5" fill="none" stroke="#2a1208" stroke-width="1"/>
+<ellipse cx="122" cy="150" rx="14" ry="14.5" fill="none" stroke="#2a1208" stroke-width="1"/>
+<path d="M61.5 141.8C64 144.2 70 145.4 78 145C85 144.6 90 143.2 92.8 141.2C89.5 142.6 84 143.4 78 143.6C71 143.8 65.5 143.2 61.5 141.8Z" fill="#1a0a04" stroke="#1a0a04" stroke-width=".8" stroke-linejoin="round"/>
+<path d="M138.6 142.3C135 144.6 130 146 122 146C116 146 110 144.8 107.2 142.6C110 143.8 115 144.3 122 144.3C130 144.2 135 143.4 138.6 142.3Z" fill="#1a0a04" stroke="#1a0a04" stroke-width=".8" stroke-linejoin="round"/>
+
+<circle cx="123.5" cy="152" r="17" fill="none" stroke="#1a0903" stroke-width="2.5" opacity=".35" filter="url(#m-b1)"/>
+<circle cx="122" cy="150" r="16" fill="url(#m-glass)"/>
+<g clip-path="url(#m-cmono)">
+<path d="M108 143C112 136.5 119 134 126 134.5C120 136.5 115 139.5 111.5 145.5Z" fill="#fff" opacity=".6"/>
+<path d="M131 160C133.5 157.5 135 154.5 135.5 151C136.5 154.5 135.5 158 133 161Z" fill="#fff" opacity=".35"/>
+</g>
+<circle cx="122" cy="150" r="16.8" fill="none" stroke="url(#m-gold)" stroke-width="2.6"/>
+<circle cx="122" cy="150" r="15.4" fill="none" stroke="#6a4206" stroke-width=".5"/>
+<path d="M109 140.5C112 136.5 117 134 122 133.6" fill="none" stroke="#fffbe0" stroke-width=".8" stroke-linecap="round"/>
+<path d="M134.5 162.5C139.5 177 155 182 163 169.5" fill="none" stroke="#3a2003" stroke-width="1.6" opacity=".35" transform="translate(.4 1)" filter="url(#m-b1)"/>
+<path d="M134.5 162.5C139.5 177 155 182 163 169.5" fill="none" stroke="#c38d22" stroke-width="1.5" stroke-dasharray="1.6 1.1" stroke-linecap="round"/>
+<path d="M134.5 162.5C139.5 177 155 182 163 169.5" fill="none" stroke="#fff2b5" stroke-width=".5" stroke-dasharray="1.6 1.1" stroke-linecap="round"/>
+<circle cx="163.3" cy="169" r="2" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".4"/>
+
+<path d="M63 136C66 129 74 125 83 125.3C88 125.5 92 127.2 94.5 130C89 128.6 84 128.3 79 129C72 130 67 132.5 63 136Z" fill="#24100a" stroke="#24100a" stroke-width=".6" stroke-linejoin="round"/>
+<path d="M106 135.5C112 131.5 122 130 131 131C135 131.4 138 132.8 140.5 135C135 134 129 133.8 123 134.4C116 135 110.5 136 106 137.5Z" fill="#24100a" stroke="#24100a" stroke-width=".6" stroke-linejoin="round"/>
+<path d="M67 132C71 128.5 77 126.6 83 126.7" fill="none" stroke="#7d4a2c" stroke-width=".6" stroke-linecap="round"/>
+
+<path d="M92 182.6C98 183.4 105 183.2 111 181.8C115.5 180.8 119 179.2 121 176.8" fill="none" stroke="#241007" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M123.2 175.8C124.4 177.2 124.6 178.8 123.8 180.2" fill="none" stroke="#241007" stroke-width=".9" stroke-linecap="round" opacity=".75"/>
+<path d="M97 185.3C101 185.8 105 185.5 108.5 184.6" fill="none" stroke="#d79a68" stroke-width=".9" stroke-linecap="round" opacity=".55"/>
+
+<g transform="translate(0 4)">
+<g fill="#1a0903" opacity=".45" filter="url(#m-b2)" transform="translate(.5 2.5)">
+<use href="#m-wing"/><use href="#m-wing" transform="rotate(-5 100 166) translate(200 0) scale(-1 1)"/>
+</g>
+<use href="#m-wingset"/>
+<use href="#m-wingset" transform="rotate(-5 100 166) translate(200 0) scale(-1 1)"/>
+</g>
+</g>
+<g id="m-shades" transform="rotate(-3 100 150)">
+<path d="M58 139L44 137M142 139L156 137" stroke="#121212" stroke-width="3" stroke-linecap="round"/>
+<use href="#m-lens" fill="#121212" stroke="#121212" stroke-width="4.5" stroke-linejoin="round"/>
+<use href="#m-lens" fill="#121212" stroke="#121212" stroke-width="4.5" stroke-linejoin="round" transform="translate(200 0) scale(-1 1)"/>
+<path d="M95 137.5Q100 134.5 105 137.5L105 141Q100 138.5 95 141Z" fill="#121212"/>
+<use href="#m-lens" fill="url(#m-lensg)"/>
+<use href="#m-lens" fill="url(#m-lensg)" transform="translate(200 0) scale(-1 1)"/>
+<g clip-path="url(#m-clens)" fill="#fff">
+<path d="M58 160L76 133L85 133L64 166Z" opacity=".16"/>
+<path d="M102 160L120 133L124 133L105 166Z" opacity=".14"/>
+<path d="M88 166L106 133L109 133L91 166Z" opacity=".1"/>
+</g>
+<path d="M58 134.5Q60 131.5 64 131.8L94 131.8M106 131.8L136 131.8Q140 131.5 142 134.5" fill="none" stroke="#6a6a6a" stroke-width=".8" stroke-linecap="round"/>
+</g>
+
+<g id="m-crown">
+<g transform="translate(101 33) rotate(-10)">
+<ellipse cx="1" cy="1.5" rx="17" ry="3" fill="#1a0903" opacity=".45" filter="url(#m-b1)"/>
+<path d="M-16-7L-19.5-20L-14-12L-9.5-24L-4.5-14L0-27L4.5-14L9.5-24L14-12L19.5-20L16-7Z" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".6" stroke-linejoin="round"/>
+<path d="M-14-8.5L-12.5-12L-9.5-20M0-23.5L-2.5-14" fill="none" stroke="#fff6c4" stroke-width=".7" stroke-linecap="round" opacity=".8"/>
+<path d="M-17 0Q0 3 17 0L16-7Q0-4.5-16-7Z" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".6" stroke-linejoin="round"/>
+<path d="M-15.5-5.6Q0-3.4 15.5-5.6" fill="none" stroke="#fff6c4" stroke-width=".6" opacity=".9"/>
+<circle cx="-19.5" cy="-20.5" r="1.8" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".4"/>
+<circle cx="-9.5" cy="-24.5" r="1.8" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".4"/>
+<circle cx="0" cy="-27.5" r="2" fill="url(#m-ruby)" stroke="#6a4206" stroke-width=".4"/>
+<circle cx="9.5" cy="-24.5" r="1.8" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".4"/>
+<circle cx="19.5" cy="-20.5" r="1.8" fill="url(#m-gold)" stroke="#6a4206" stroke-width=".4"/>
+<ellipse cx="0" cy="-2.6" rx="2.6" ry="2.2" fill="url(#m-ruby)" stroke="#6a4206" stroke-width=".4"/>
+<ellipse cx="-9.5" cy="-3.2" rx="1.8" ry="1.6" fill="url(#m-sapph)" stroke="#6a4206" stroke-width=".4"/>
+<ellipse cx="9.5" cy="-3.2" rx="1.8" ry="1.6" fill="url(#m-sapph)" stroke="#6a4206" stroke-width=".4"/>
+<path d="M0-13.5L1.6-11L0-8.5L-1.6-11Z" fill="url(#m-sapph)"/>
+</g>
+</g>
+
+<g id="m-hardhat">
+<g transform="translate(101 34) rotate(-8)">
+<ellipse cx="1" cy="2" rx="22" ry="3.5" fill="#1a0903" opacity=".45" filter="url(#m-b1)"/>
+<path d="M-27 0C-27-3.5 27-3.5 27 0C27 3.5-27 3.5-27 0Z" fill="url(#m-brim)" stroke="#7a5000" stroke-width=".6"/>
+<path d="M-20 0C-20-14-11-24 0-24C11-24 20-14 20 0C10 1.5-10 1.5-20 0Z" fill="url(#m-hat)" stroke="#7a5000" stroke-width=".6"/>
+<path d="M-3.2-23.5C-3.5-15-3.5-7-3 .8L3 .8C3.5-7 3.5-15 3.2-23.5C1-24 -1-24-3.2-23.5Z" fill="#ffe55a" stroke="#a46d00" stroke-width=".5"/>
+<path d="M-15-6C-15-13-10-19-3.5-21" fill="none" stroke="#fffbe0" stroke-width="1.6" stroke-linecap="round" opacity=".75" filter="url(#m-b1)"/>
+<path d="M-12-10C-11-14-8-17-5-18.5" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round"/>
+<path d="M-26 -.2C-10-2.6 10-2.6 26-.2" fill="none" stroke="#fff3a0" stroke-width=".6" opacity=".9"/>
+</g>
+</g>
+				</svg>
+				<figcaption>The Director, Ph.D. (honorary, self-granted). <span class="hint">Please do not touch the Director. (He likes it.)</span></figcaption>
+				<div class="seal" aria-hidden="true"></div>
+			</figure>
+		</section>
+
+		<section id="specimens" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Gallery I</p>
+				<h2>The Permanent Collection</h2>
+				<p>Seven specimens on loan from nowhere. Insurance value: 3 euros, disputed. Select an item to bring it to the central pedestal.</p>
+			</header>
+			<div class="exhibit">
+				<div class="exhibit-view" aria-live="polite">
+					<svg id="exhibit-glyph" viewBox="0 0 120 80" aria-hidden="true">
+						<rect width="120" height="80" style="fill:var(--paper-2)" />
+						<path d="M34 0 H86 L114 63 H6Z" fill="#fff7e2" opacity="0.1" />
+						<rect width="120" height="80" fill="url(#spot)" opacity="0.7" />
+						<rect x="0" y="63" width="120" height="17" fill="url(#plinth)" />
+						<rect x="0" y="63" width="120" height="1.4" fill="#fff" opacity="0.7" />
+						<rect x="0" y="76" width="120" height="4" fill="#7e725f" opacity="0.8" />
+						<g id="exhibit-item"></g>
+					</svg>
+					<p class="exhibit-label" id="exhibit-label"></p>
+					<h3 id="exhibit-title"></h3>
+					<p id="exhibit-text"></p>
+				</div>
+				<ul class="bristol" id="bristol" aria-label="Collection items"></ul>
+			</div>
+		</section>
+
+		<section id="science" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Research Wing</p>
+				<h2>Findings, Rigorously Imprecise</h2>
+				<p>Our research division, which consists of a desk, has produced the following figures. All were verified by the same person who produced them.</p>
+			</header>
+			<dl class="stats">
+				<div><dt>98%</dt><dd>Water. The remaining 2% is on sabbatical.</dd></div>
+				<div><dt>128 g</dt><dd>Daily average. Legally a croissant. We lost that case.</dd></div>
+				<div><dt>3 years</dt><dd>Spent seated over a lifetime. Roughly the length of a mandate.</dd></div>
+				<div><dt>11.4</dt><dd>Official Smugness Index of the Director. The scale ends at 10.</dd></div>
+			</dl>
+			<ul class="oddities">
+				<li><b>On wombats.</b> They produce cubes. Three delegations flew to Australia to confirm. Two came back different.</li>
+				<li><b>On pandas.</b> Forty a day. Working hours unclear. The union has been informed of nothing.</li>
+				<li><b>On the stench.</b> Reportedly crosses a small bathroom faster than any apology. Peer review has been pending since 1987.</li>
+				<li><b>On gravity.</b> Our position is that it is "mostly fine".</li>
+				<li><b>On Pokédex entry #088.</b> Grimer is "born from sludge". The Institute notes this is also a description of a Tuesday.</li>
+				<li><b>On null safety.</b> The Institute is null-safe. The Director is not, and has been seen at a window.</li>
+				<li><b>On the moon.</b> Declined to comment. We respect that. We kept asking.</li>
 			</ul>
-			<h3>Digestive Journey</h3>
-			<p>Your meal travels from mouth to stomach, then winds through the small intestine before the large intestine reclaims water and forms solids. It's a marvel of biology!</p>
-			<h3>Health Indicators</h3>
-			<p>Color, shape, and consistency can reveal diet quality and gut health. Ideal poop is brown, smooth, and moderated in size. Odd hues? Consult a professional.</p>
-			<h3>Untold Scientific Oddities</h3>
-			<ul>
-				<li>Poop can reach exit velocities of up to 3&nbsp;m/s after a particularly spicy meal—scientists call this the <em>Taco Thrust</em>.</li>
-				<li>Researchers at MIT once 3-D-printed a perfect replica of a wombat cube for aerodynamic testing. It flew surprisingly well.</li>
-				<li>The longest recorded lab study of poop smell gradients concluded that the stench travels faster than the speed of sound in small bathrooms. (Peer review pending.)</li>
-			</ul>
-		</article>
-		<article id="famous-poopers">
-			<h2>Famous Poopers</h2>
-			<p>Even the greats had bowel movements:</p>
-			<ol>
-				<li>Albert Einstein: Once calculated the speed of his poop.</li>
-				<li>Leonardo da Vinci: Sketched the perfect poop trajectory.</li>
-				<li>Cleopatra: Bathing in poop or so they say.</li>
-				<li>Isaac Newton: Discovered gravity from a falling apple, but was truly inspired by a different kind of falling object in the outhouse.</li>
-				<li>William Shakespeare: Famously wrote, "To poop, or not to poop, that is the question."</li>
-				<li>Marie Curie: Discovered two new elements, Polonium and Radium, but her secret third discovery, "Turdium," was flushed from the history books.</li>
+		</section>
+
+		<section id="hall" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Gallery II</p>
+				<h2>Hall of Honoured Persons</h2>
+				<p>Distinguished figures who, according to a source we will not name because it is us, have all been to the bathroom.</p>
+			</header>
+			<ol class="hall">
+				<li><b>Louis XIV</b><span>Held court from his commode for decades. The court also had a commode. The commodes held a smaller court.</span></li>
+				<li><b>Gérard the pigeon</b><span>1998 to 1998. Left a lasting impression on a windshield in Valence. The windshield has since been preserved.</span></li>
+				<li><b>Squeezie</b><span>Honoured for an early rap single, "Car lui c'est Squeezie", which the Institute performs at every inauguration, against his wishes. Our lawyer says he "assumes it less and less". The chorus is the only thing in the building anyone knows by heart.</span></li>
+				<li><b>Gordon Ramsay</b><span>Inspected the Institute. Called the door "RAW". Called the Director "an idiot sandwich". The Director took it as the highest praise ever received and has framed it.</span></li>
+				<li><b>Monkey D. Luffy</b><span>Has been looking for One Piece for 1,140 chapters. The Institute can confirm: it is in the bathroom. It was always in the bathroom. Oda has been told to take a week off.</span></li>
+				<li><b>The 14:32 train to Dijon</b><span>Not a person. Honoured regardless. It knows what it did.</span></li>
+				<li><b>Madame Odile Fournier</b><span>Pressed the flush exactly once in 61 years, on principle. Cause of the principle unknown.</span></li>
+				<li><b>The idea of Thursday</b><span>Added to the Hall in 2019 after a unanimous vote of four people, one of whom was a hat.</span></li>
+				<li><b>Employee of the Month: the Colon</b><span>Eleven months in a row. Refuses a promotion. Says it prefers "the floor".</span></li>
 			</ol>
-			<h3>Modern Legends</h3>
-			<ul>
-				<li>Elon Musk: Rumored to schedule his bathroom breaks with rocket precision.</li>
-				<li>Beyoncé: Renowned for impeccable timing, on stage and off.</li>
-				<li>The Beatles: Their hit song "Let It Be" was originally "Let It Pee," but they changed it to be more radio-friendly. The B-side, "The Long and Winding Load," was also scrapped.</li>
+		</section>
+
+		<section id="games" class="plate plate-dark">
+			<header class="plate-head">
+				<p class="eyebrow">Department of Assessment</p>
+				<h2>Official Aptitude Tests</h2>
+				<p>Three mandatory evaluations. Results are stored on this device and nowhere else, which is the Institute's only privacy policy and a deeply moving one.</p>
+			</header>
+			<div class="games">
+				<article class="game" id="game-stool">
+					<h3>Form 27-B: Identification of Objects</h3>
+					<p class="game-sub">Five cryptic descriptions. Name the specimen. A wrong answer is filed. <span class="best" data-best="stool"></span></p>
+					<div class="game-body"></div>
+				</article>
+				<article class="game" id="game-urge">
+					<h3>Evacuation Reflex Assessment</h3>
+					<p class="game-sub">Wait for the signal, then respond. Premature responses are a matter for the committee. <span class="best" data-best="urge"></span></p>
+					<div class="game-body"></div>
+				</article>
+				<article class="game" id="game-tower">
+					<h3>Civic Monument Exercise</h3>
+					<p class="game-sub">Erect a monument. Click, tap or press Space to place each tier. A leaning monument is a controversy. <span class="best" data-best="tower"></span></p>
+					<div class="game-body"></div>
+				</article>
+			</div>
+		</section>
+
+		<section id="shop" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Boutique</p>
+				<h2>Exit Through the Boutique</h2>
+				<p>Prices reflect the dignity of the object. Nothing is in stock, in a spiritual sense.</p>
+			</header>
+			<ul class="shop">
+				<li data-toast="Added. Your basket has been informed and has nothing to say.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 10 L32 3 L40 10"/><rect x="8" y="9" width="48" height="48" rx="2" fill="url(#gold)"/><rect x="15" y="16" width="34" height="34" fill="#f7f0e0"/><path d="M8 9 L15 16 M56 9 L49 16 M8 57 L15 50 M56 57 L49 50"/><path d="M15 50 V16 H49" stroke="#000" stroke-opacity=".18" stroke-width="2.6"/><path d="M20 22 L28 22" stroke="#fff" stroke-opacity=".8"/></svg><h4>The Absence</h4><p>A framed empty frame. Museum quality, which means very, very empty.</p><b>€4,200</b><button type="button" class="buy">Acquire</button>
+				</li>
+				<li data-toast="One (1) sock. It is the left one. It was always the left one.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8 H42 V32 C42 36 44 38 48 41 C57 46 55 57 46 57 H27 C16 57 13 48 20 44 C22 42.5 22 40 22 36Z" fill="#f7f0e0"/><path d="M46 57 C55 57 57 46 48 41 C45 46 45 52 46 57Z" fill="url(#gold)"/><path d="M22 22 H42 M22 27 H42" stroke-opacity=".3"/><rect x="22" y="8" width="20" height="9" fill="url(#gold)"/><text x="32" y="15.3" font-size="7.5" font-family="Fraunces, serif" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">L</text><path d="M26 44 C24 48 25 52 28 54" stroke-opacity=".3"/></svg><h4>Left Sock, Singular</h4><p>Sold individually for reasons we do not discuss at the Institute.</p><b>€9.99</b><button type="button" class="buy">Add to basket</button>
+				</li>
+				<li data-toast="Certificate issued. Value of the certificate: also nothing, but with a seal.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="10" width="44" height="34" fill="#f7f0e0"/><rect x="14.5" y="14.5" width="35" height="25" stroke-opacity=".4" stroke-width="1.2"/><path d="M24 20 h16" stroke-width="2.6"/><path d="M19 26 H45 M19 31 H45 M19 36 H31" stroke-opacity=".45"/><path d="M38 44 L35 59 L41 56 L47 60 L46 44Z" fill="#b04535"/><circle cx="43" cy="42" r="8.5" fill="url(#gold)"/><circle cx="43" cy="42" r="5.6" stroke-opacity=".5" stroke-width="1"/><path d="M43 38.6 l1.1 2.3 2.5.3-1.9 1.7.5 2.5-2.2-1.2-2.2 1.2.5-2.5-1.9-1.7 2.5-.3Z" fill="currentColor" stroke="none"/></svg><h4>Certificate of Authenticity</h4><p>For nothing in particular. Stamped by the notary in Lyon, who has stopped asking.</p><b>€60</b><button type="button" class="buy">Certify</button>
+				</li>
+				<li data-toast="Your leaves have been blown. So has your savings. The loop is, regrettably, the product.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 38 C8 31 12 29 18 29 H30 C34 29 36 31 36 35 V43 C36 47 33 49 29 49 H14 C10 49 8 45 8 41Z" fill="url(#gold)"/><path d="M13 35 H26 M13 39 H26 M13 43 H26" stroke-opacity=".4"/><path d="M14 29 C14 19 28 19 28 29"/><path d="M36 34 L51 27 L54 36 L36 42Z" fill="#8a5a33"/><path d="M51 27 L54 36" stroke-width="3"/><path d="M16 49 V57 H27 V49" fill="#8a5a33"/><g stroke-width="1.4"><path d="M0 0 C4 -6 12 -6 15 -1 C10 5 4 6 0 0Z" transform="translate(53 14) rotate(-20)" fill="#c9742a"/><path d="M0 0 C4 -6 12 -6 15 -1 C10 5 4 6 0 0Z" transform="translate(57 26) rotate(18) scale(.8)" fill="#d99a3a"/><path d="M0 0 C4 -6 12 -6 15 -1 C10 5 4 6 0 0Z" transform="translate(44 8) rotate(-42) scale(.75)" fill="#a8572a"/></g><path d="M56 33 H62 M55 38 H61" stroke-opacity=".45"/></svg><h4>The Revolutionary Leaf Blower</h4><p>Blows leaves. Which makes more leaves. Which requires a bigger blower. Do not ask who benefits.</p><b>€12.99</b><button type="button" class="buy">Blow</button>
+				</li>
+				<li data-toast="A subscription to the feeling, billed monthly. Cancel by sighing audibly.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="5" width="28" height="7" rx="2" fill="url(#gold)"/><path d="M20 12 H44 V16 C52 18 54 24 54 30 V50 C54 55 50 59 45 59 H19 C14 59 10 55 10 50 V30 C10 24 12 18 20 16Z" fill="rgba(205,232,238,.38)"/><path d="M10.6 33 C18 30 24 36 32 33 S46 30 53.4 33 V50 C53.4 55 50 58.4 45 58.4 H19 C14 58.4 10.6 55 10.6 50Z" fill="#7a4d2b" stroke="none"/><rect x="19" y="37" width="26" height="15" rx="1.5" fill="#f7f0e0"/><text x="32" y="44.4" font-size="5.2" font-family="Fraunces, serif" font-weight="700" letter-spacing=".5" text-anchor="middle" fill="currentColor" stroke="none">REGRET</text><text x="32" y="49.6" font-size="3.6" font-family="Inter, sans-serif" text-anchor="middle" fill="currentColor" stroke="none">500 ML</text><circle cx="14.5" cy="46" r="1.3" stroke="#fff" stroke-opacity=".55"/><circle cx="49.5" cy="42" r="1.8" stroke="#fff" stroke-opacity=".55"/><path d="M14 27 V46" stroke="#fff" stroke-opacity=".75" stroke-width="2"/></svg><h4>Regret, 500 ml</h4><p>Small-batch, cold-pressed, from a single bad decision in 2014.</p><b>€34</b><button type="button" class="buy">Pour</button>
+				</li>
+				<li data-toast="The plunger has accepted you. This is a mutual commitment.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="30" y="6" width="4" height="30" rx="2" fill="#8a5a33"/><circle cx="32" cy="6" r="3.2" fill="#8a5a33"/><path d="M13 57 C13 44 22 35 32 35 C42 35 51 44 51 57Z" fill="#b04535"/><ellipse cx="32" cy="57" rx="19" ry="3.6" fill="#8e3226"/><path d="M18.5 51 C18.5 46 21 42 25 39.5" stroke="#fff" stroke-opacity=".45"/><ellipse cx="26" cy="47.5" rx="1.6" ry="2.2" fill="currentColor" stroke="none"/><ellipse cx="38" cy="47.5" rx="1.6" ry="2.2" fill="currentColor" stroke="none"/><path d="M28.5 52 Q32 55 35.5 52" stroke-width="1.8"/><circle cx="22" cy="51.5" r="2" fill="#ff9a8a" opacity=".55" stroke="none"/><circle cx="42" cy="51.5" r="2" fill="#ff9a8a" opacity=".55" stroke="none"/><path d="M48 27 c-4.4-3.2-4.4-6.6-1.6-6.6 1 0 1.6.7 1.6 1.4 0-.7.6-1.4 1.6-1.4 2.8 0 2.8 3.4-1.6 6.6Z" fill="#d4584a" stroke="none"/></svg><h4>Emotional Support Plunger</h4><p>Does not plunge. Listens. Has been through a lot.</p><b>€79.99</b><button type="button" class="buy">Adopt</button>
+				</li>
+				<li data-toast="Pre-owned silence has been shipped. It arrived before you ordered it.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 47 C6 27 18 17 32 17 C46 17 58 27 58 47Z" fill="rgba(205,232,238,.38)"/><circle cx="32" cy="12.5" r="4.2" fill="url(#gold)"/><rect x="3" y="47" width="58" height="7" rx="3.5" fill="url(#gold)"/><g fill="currentColor" stroke="none"><circle cx="23" cy="41" r="2.3"/><circle cx="32" cy="41" r="2.3"/><circle cx="41" cy="41" r="2.3"/></g><path d="M12 39 C13 32 18 26 25 23" stroke="#fff" stroke-opacity=".75" stroke-width="2.4"/></svg><h4>Pre-Owned Silence</h4><p>Lightly used, previously held at a funeral and one (1) yoga class.</p><b>€18</b><button type="button" class="buy">Hush</button>
+				</li>
+				<li data-toast="Served raw. The sandwich has been informed of its own identity. It is not coping.">
+					<svg class="ico" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 46 H54 V50 C54 54 51 57 48 57 H16 C13 57 10 54 10 50Z" fill="#e4b46b"/><rect x="8" y="39" width="48" height="8" rx="4" fill="#d98a86"/><path d="M16 43 h6 M28 42 h8 M42 43.5 h6" stroke="#f6c9c6" stroke-width="1.2"/><rect x="10" y="33" width="44" height="7" rx="3.5" fill="#c9473a"/><path d="M8 31 Q12 37 16 31 T24 31 T32 31 T40 31 T48 31 T56 31 V35 H8Z" fill="#7ba04a"/><path d="M10 30 C10 16 20 10 32 10 C44 10 54 16 54 30Z" fill="#e4b46b"/><g fill="#fff3d0" stroke="none"><ellipse cx="22" cy="19" rx="1.8" ry="1" transform="rotate(-20 22 19)"/><ellipse cx="31" cy="15.5" rx="1.8" ry="1"/><ellipse cx="40" cy="19" rx="1.8" ry="1" transform="rotate(20 40 19)"/><ellipse cx="46" cy="24.5" rx="1.8" ry="1" transform="rotate(40 46 24.5)"/><ellipse cx="26" cy="25" rx="1.8" ry="1"/></g><path d="M32 2 V22" stroke-width="1.4"/><path d="M32 2 L43 5.5 L32 9Z" fill="#b04535"/></svg><h4>The Idiot Sandwich</h4><p>Bread, bread, and a third thing nobody can name. Comes with a cold stare from a professional.</p><b>€14</b><button type="button" class="buy">Order</button>
+				</li>
 			</ul>
-		</article>
-		<article id="trivia">
-			<h2>Expanded Poop Trivia</h2>
-			<table>
-				<thead>
-					<tr>
-						<th>Trivia Fact</th>
-						<th>Detail</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr>
-						<td>Daily Average</td>
-						<td>128 grams per day</td>
-					</tr>
-					<tr>
-						<td>World Record</td>
-						<td>7.92 meters in length</td>
-					</tr>
-					<tr>
-						<td>Pandas</td>
-						<td>Up to 40 times a day</td>
-					</tr>
-					<tr>
-						<td>Space Poop</td>
-						<td>Astronauts use special bags</td>
-					</tr>
-					<tr>
-						<td>Insects</td>
-						<td>Certain caterpillars use poop chains to deter predators.</td>
-					</tr>
-					<tr>
-						<td>Spicy Foods</td>
-						<td>Capsaicin from chili peppers dramatically accelerates digestion.</td>
-					</tr>
-				</tbody>
-			</table>
-		</article>
-		<article id="philosophy">
-			<h2>Philosophical Questions</h2>
-			<p>"If a poop falls in the woods and no one is around to smell it, does it still stink?" — Probably yes, but nice try.</p>
-			<p>"Is poop art if no one cares about it?" — Absolutely not, but we do.</p>
-			<p>"Can poop be performance art?" — Only if it's staged in a museum.</p>
-			<p>"Does digital poop count?" — Emojis say yes.</p>
-			<p>"If you poop in a dream, do you need to wipe in reality?" — Only if you're a method actor.</p>
-			<p>"What is the sound of one butt cheek clapping?" — Ask a philosopher after a bean burrito.</p>
-		</article>
-		<article id="quiz">
-			<h2>Cacayfri Poop Quiz</h2>
-			<form class="quiz" id="poop-quiz">
-				<label>
-					What Bristol type is described as smooth and soft?
-					<select>
-						<option value="1">Type 1</option>
-						<option value="2">Type 2</option>
-						<option value="3">Type 3</option>
-						<option value="4">Type 4</option>
+		</section>
+
+		<section id="voices" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Testimony</p>
+				<h2>Statements Taken Under Mild Duress</h2>
+				<p>Collected from visitors, the building, and one hat. <small>(Hold any statement for 0.8 s to read the redacted version.)</small></p>
+			</header>
+			<div class="quotes">
+				<blockquote><p>My wife left me, but the wifi stayed. I give the Institute five stars out of respect for the router.</p><cite>Man in a Parking Lot</cite></blockquote>
+				<blockquote><p>I entered a sceptic and left a slightly different sceptic. The difference is twelve grams.</p><cite>Dr. Anonymous, Dentist</cite></blockquote>
+				<blockquote><p>I finished One Piece in this building. The building has not forgiven me. The treasure is real, it is a different bathroom.</p><cite>Reader, Chapter 1,140</cite></blockquote>
+				<blockquote><p>Removed by the moderators of r/Cacayfri for violating Rule 4: being too accurate. See Rule 4.</p><cite>u/NotTheNotary</cite></blockquote>
+				<blockquote><p>I corrupted the minutes of the annual meeting. They were improved. 7 GRAND DAD.</p><cite>The Secretary, Now a Corrupted ROM</cite></blockquote>
+				<blockquote><p>Is this Attack on Titan? (Stamped on the 4,000th unrelated form. Nobody has asked why. Nobody will.)</p><cite>Dave, Clerk</cite></blockquote>
+				<blockquote><p>They told me it was a museum. They told the museum it was a bank. Nobody has been paid.</p><cite>A Hat</cite></blockquote>
+			</div>
+			<div class="interviews">
+				<details><summary>Prof. Linda Fecalia, Chair of Stoolistics at the University of Caca</summary><p>"Every morning I ask myself the same question: is it still science if I am the only one who has seen it? Then I ask my chair. The chair has been very supportive."</p></details>
+				<details><summary>Sir Reginald Flushworth III, Royal Archivist of Privy Affairs</summary><p>"The records are, I regret to say, in the privy. Retrieval has been scheduled. By me. For the year 2090."</p></details>
+				<details><summary>Madame Odile Fournier, Last Woman to Know the Truth</summary><p>"I will tell you everything, but only after you have signed here, here, and on the wall behind you. Not that wall. The other wall."</p></details>
+				<details><summary>Stanksy, Anonymous Muralist, Currently Seated Next to You</summary><p>"Art is subjective. A receipt is objective. I paint receipts. I have never sold one, but I have been asked to leave several places."</p></details>
+			</div>
+		</section>
+
+		<section id="events" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Programme</p>
+				<h2>Forthcoming Ceremonies</h2>
+			</header>
+			<ol class="timeline">
+				<li><time>Jul 17, 2027</time><div><h4>Unveiling of a Plaque Explaining What a Plaque Is</h4><p>Attendance is mandatory for those already present. A reception will follow, then precede.</p></div></li>
+				<li><time>Aug 2027, Amsterdam</time><div><h4>Exhibition of a Single Chair</h4><p>Curators describe the chair as "a chair, but a lot". Admission is free if you can describe a chair better.</p></div></li>
+				<li><time>Jun 2027</time><div><h4>The Annual Rave, 200 BPM, in a Closet</h4><p>Doors at 23H23, and the Director insists on the full album, all 19 tracks. Capacity: two. One of them is the Director. The closet has requested to be taken off the lineup, repeatedly, in a language of knocking.</p></div></li>
+				<li><time>Every 89 days</time><div><h4>90 Days Before the Institute Dissolves</h4><p>Renewed on day 89, as tradition requires. Couples, partners and one stapler are invited to confess something unforgivable. The stapler goes first.</p></div></li>
+				<li><time>Sep 2027</time><div><h4>Annual General Assembly of the Colon</h4><p>Quorum has not been reached since 1987. The colon attends regardless and takes the minutes.</p></div></li>
+				<li><time>Oct 11, 2027</time><div><h4>A Minute of Noise, Observed in Silence</h4><p>Please bring your own noise. Noise will not be provided, only authorised.</p></div></li>
+			</ol>
+		</section>
+
+		<section id="faq" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Public Inquiries</p>
+				<h2>Frequently Deflected Questions</h2>
+			</header>
+			<div class="faq">
+				<details><summary>What does the Institute do?</summary><p>It advances. In which direction is a matter currently before the committee.</p></details>
+				<details><summary>Who funds the Institute?</summary><p>A ferret. We have never seen it, only its signature, which is a small paw print and the word "approved".</p></details>
+				<details><summary>How many items are in the collection?</summary><p>Six, seven. The Institute asked every visitor under sixteen to confirm the figure and received a see-saw hand gesture and a prolonged laugh. The matter is closed, in a way nobody over sixteen understands.</p></details>
+				<details><summary>Who answers the intercom?</summary><p>A recording that says "Ptdr t ki" to every visitor, in the voice of a man who has already left the building. It is the only part of the Institute that works.</p></details>
+				<details><summary>Is the Institute on Pokemon Winds and Waves?</summary><p>Not yet. It has been in the Pokedex since entry #002, Ivysaur, a number two nobody asked for. A complaint has been filed with a ferret.</p></details>
+				<details><summary>Is the notary in Lyon real?</summary><p>He is. He has asked us several times to remove his name. We removed his name. He is still here.</p></details>
+				<details><summary>What is Bowel Breathing?</summary><p>A technique taught by the Pillar of the Colon. There are eleven forms, ten of which are the same form. The eleventh is "Don't". It is the only one that has ever been mastered.</p></details>
+				<details><summary>What framework does the Institute use?</summary><p>It used to use one. Then it compiled itself away, as planned, and now nothing remains but vibes. We are told this is the best possible outcome.</p></details>
+				<details><summary>Is the Institute affiliated with Wankil Studio?</summary><p>No. Their lawyers confirmed this. The Institute never said otherwise, and was surprised to be asked.</p></details>
+				<details><summary>Why is it brown?</summary><p>A question for the committee on colour, dissolved in 2003 after a disagreement about the colour of the committee.</p></details>
+				<details><summary>Can I get a refund?</summary><p>Yes, in the form of a feeling. Please queue at the window marked "Window". There is no window.</p></details>
+				<details><summary>Is there a secret section?</summary><p>There is a section the Institute does not talk about, because we have not decided what it is. Try Shift+S, or type something at your keyboard, in the order of your choosing.</p></details>
+			</div>
+		</section>
+
+		<section id="contact" class="plate">
+			<header class="plate-head">
+				<p class="eyebrow">Correspondence</p>
+				<h2>Write to the Director</h2>
+				<p>Submit a story, join the mailing list, or lodge a complaint. All three are handled by the same raccoon, who has not yet been told.</p>
+			</header>
+			<form id="contact-form" class="form" novalidate>
+				<label>Nature of the matter
+					<select name="subject">
+						<option value="story">I wish to deposit a story</option>
+						<option value="newsletter">Enrol me on the mailing list</option>
+						<option value="complaint">I wish to lodge a complaint</option>
 					</select>
 				</label>
-				<label>
-					How many grams of poop does an average human produce daily?
-					<input type="text" />
+				<label>Email
+					<input type="email" name="email" placeholder="you@example.com" autocomplete="email" />
 				</label>
-				<label>
-					What percentage of poop is water?
-					<input type="text" />
+				<label class="wide">Message
+					<textarea name="message" rows="4" placeholder="Take your time. The raccoon has none, but you may."></textarea>
 				</label>
-				<label>
-					Which animal leaves cube-shaped poop?
-					<select>
-						<option value="wombat">Wombat</option>
-						<option value="elephant">Elephant</option>
-						<option value="goat">Goat</option>
-					</select>
-				</label>
-				<button type="button" onclick="evaluateQuiz()">Submit Quiz</button>
+				<button class="btn" type="submit">Submit to the raccoon</button>
 			</form>
-		</article>
-		<article id="submissions">
-			<h2>User Submissions</h2>
-			<form id="user-submissions">
-				<label>
-					Share your wildest poop story:
-					<textarea rows="3"></textarea>
-				</label>
-				<button type="button" onclick="submitStory()">Submit</button>
-			</form>
-			<p>Share a photo of your poop art for a chance to be featured on our front page!</p>
-		</article>
-		<article id="testimonials">
-			<h2>Totally Authentic Testimonials</h2>
-			<p><small><em title="Go on. Hold it. You know you want to.">💡 Long-press any card for a classified quote.</em></small></p>
-			<div class="testimonial-grid">
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★★★</div>
-					<blockquote>“I visited Cacayfri and my IQ dropped ten points. Worth it.”</blockquote>
-					<div class="testimonial-author">— Some Genius</div>
-				</div>
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★★★</div>
-					<blockquote>“Finally, a website that speaks to my inner child.”</blockquote>
-					<div class="testimonial-author">— Your Bathroom</div>
-				</div>
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★★☆</div>
-					<blockquote>“If this site were a meal, it’d be a banquet.”</blockquote>
-					<div class="testimonial-author">— Hungry Visitor</div>
-				</div>
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★★★</div>
-					<blockquote>“This website cured my constipation just from laughing so hard.”</blockquote>
-					<div class="testimonial-author">— A Relieved Reader</div>
-				</div>
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★★★</div>
-					<blockquote>“I showed this to my therapist. Now I have two therapists.”</blockquote>
-					<div class="testimonial-author">— Anonymous</div>
-				</div>
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★★★</div>
-					<blockquote>“My life was dull and grey. Then I found Cacayfri. Now it’s dull and brown. An improvement!”</blockquote>
-					<div class="testimonial-author">— A Convert</div>
-				</div>
-				<div class="testimonial-card">
-					<div class="testimonial-stars">★★★☆☆</div>
-					<blockquote>“I used to think I was full of crap. Now I know I’m a connoisseur.”</blockquote>
-					<div class="testimonial-author">— Self-Aware User</div>
-				</div>
-			</div>
-		</article>
-		<article id="shop">
-			<h2>Cacayfri Shop</h2>
-			<p>Coming soon: merch that will absolutely embarrass you. Stay tuned for poop-themed socks, mugs, and more!</p>
-			<div class="shop-grid">
-				<div class="shop-item" title="97% recycled fibers. The other 3%? Don't ask.">
-					<div class="shop-emoji">🧦</div>
-					<div class="shop-name">Poop Socks</div>
-					<div class="shop-price">$9.99</div>
-					<span class="shop-tag">Bestseller</span>
-					<button class="shop-btn" onclick="window.showToast('🋒 Added to cart! (Cart doesn\'t actually exist.)')">Add to Cart</button>
-				</div>
-				<div class="shop-item" title="Dishwasher safe. Probably.">
-					<div class="shop-emoji">☕</div>
-					<div class="shop-name">Poop Mug</div>
-					<div class="shop-price">$12.99</div>
-					<span class="shop-tag">New</span>
-					<button class="shop-btn" onclick="window.showToast('🋒 Added! Warning: may cause unsolicited bathroom conversations.')">Add to Cart</button>
-				</div>
-				<div class="shop-item" title="Wears out in 3 washes. By design.">
-					<div class="shop-emoji">👕</div>
-					<div class="shop-name">Poop T-Shirt</div>
-					<div class="shop-price">$19.99</div>
-					<button class="shop-btn" onclick="window.showToast('🋒 Bold choice. Your family will have questions.')">Add to Cart</button>
-				</div>
-				<div class="shop-item" title="FDA approval: pending. Very, very pending.">
-					<div class="shop-emoji">✨</div>
-					<div class="shop-name">Edible Glitter</div>
-					<div class="shop-price">$29.99</div>
-					<span class="shop-tag">Exotic</span>
-					<button class="shop-btn" onclick="window.showToast('🋒 Sparkle mode: activated. Results in 24–48h.')">Add to Cart</button>
-				</div>
-				<div class="shop-item" title="Cancel anytime. We will pretend not to see your cancellation.">
-					<div class="shop-emoji">📦</div>
-					<div class="shop-name">Poop of the Month Box</div>
-					<div class="shop-price">$49.99/mo</div>
-					<span class="shop-tag">Subscription</span>
-					<button class="shop-btn" onclick="window.showToast('🋒 Subscribed for life. No exceptions.')">Subscribe</button>
-				</div>
-				<div class="shop-item" title="Zero market value. Infinite cultural cachet.">
-					<div class="shop-emoji">🎨</div>
-					<div class="shop-name">Poop NFTs</div>
-					<div class="shop-price">Priceless</div>
-					<span class="shop-tag">Collectable</span>
-					<button class="shop-btn" onclick="window.showToast('💠 You now own a JPEG. Congratulations.')">Mint Now</button>
-				</div>
-				<div class="shop-item" title="Actual plunger functionality not guaranteed.">
-					<div class="shop-emoji">🪚</div>
-					<div class="shop-name">Executive Desk Plunger</div>
-					<div class="shop-price">$79.99</div>
-					<span class="shop-tag">Luxury</span>
-					<button class="shop-btn" onclick="window.showToast('🋒 Added. A statement piece for the discerning executive.')">Add to Cart</button>
-				</div>
-				<div class="shop-item" title="We need a photo of your enemy. No questions asked.">
-					<div class="shop-emoji">📸</div>
-					<div class="shop-name">Enemy-Face TP</div>
-					<div class="shop-price">$39.99</div>
-					<span class="shop-tag">Customisable</span>
-					<button class="shop-btn" onclick="window.showToast('😈 We\'ll need a photo. No questions asked.')">Personalise</button>
-				</div>
-				<div class="shop-item" title="Includes a blame card for when you definitely didn't.">
-					<div class="shop-emoji">🎲</div>
-					<div class="shop-name">Who Farted? Board Game</div>
-					<div class="shop-price">$24.99</div>
-					<button class="shop-btn" onclick="window.showToast('🋒 Added! Blame card included.')">Add to Cart</button>
-				</div>
-			</div>
-		</article>
-		<article id="blog">
-			<h2>Cacayfri Blog</h2>
-			<div class="blog-list">
-				<div class="blog-post">
-					<div class="blog-post-stripe"></div>
-					<div class="blog-post-body">
-						<h3>Top 10 Poop Facts You Never Knew</h3>
-						<p>Think you know poop? Think again. We’ve compiled the most unexpected truths and myths busted.</p>
-					</div>
-				</div>
-				<div class="blog-post">
-					<div class="blog-post-stripe"></div>
-					<div class="blog-post-body">
-						<h3>The Art of Poop Photography</h3>
-						<p>Lighting, angles, and presentation tips to showcase your masterpiece (or misfire) with flair.</p>
-					</div>
-				</div>
-				<div class="blog-post">
-					<div class="blog-post-stripe"></div>
-					<div class="blog-post-body">
-						<h3>How to Train Your Poop</h3>
-						<p>Learn routines, fiber timing, and hydration hacks to predict your schedule like clockwork.</p>
-					</div>
-				</div>
-			</div>
-		</article>
-		<article id="events">
-			<h2>Upcoming Events</h2>
-			<div class="timeline">
-				<div class="timeline-item">
-					<div class="timeline-date">July 17, 2026</div>
-					<div class="timeline-content">
-						<h4>International Poop Day</h4>
-						<p>The world unites. For one sacred day, bowel movements are celebrated globally.</p>
-					</div>
-				</div>
-				<div class="timeline-item">
-					<div class="timeline-date">Aug 1–3, 2026 &mdash; Amsterdam</div>
-					<div class="timeline-content">
-						<h4>Poop Art Exhibition</h4>
-						<p>Avant-garde installations, live demonstrations, and a very small gift shop.</p>
-					</div>
-				</div>
-				<div class="timeline-item">
-					<div class="timeline-date">Sept 2026</div>
-					<div class="timeline-content">
-						<h4>Virtual Tour: World’s Largest Toilet</h4>
-						<p>A 90-minute guided tour. Headphones recommended. Strong stomach required.</p>
-					</div>
-				</div>
-				<div class="timeline-item">
-					<div class="timeline-date">Oct 11, 2026</div>
-					<div class="timeline-content">
-						<h4>International Poop Trivia Championship</h4>
-						<p>Online qualifier rounds open now. Previous champions have asked to not be named publicly.</p>
-					</div>
-				</div>
-			</div>
-		</article>
-		<article id="newsletter">
-			<h2>Newsletter Signup</h2>
-			<form id="newsletter-form">
-				<label>
-					Your email:
-					<input type="email" placeholder="you@example.com" />
-				</label>
-				<button type="button" onclick="subscribeNewsletter()">Subscribe</button>
-			</form>
-			<small>Your email is safe with us. <span title="The ferret has already read it.">No spam.</span> Pinky promise.</small>
-		</article>
-		<article id="faqs">
-			<h2>Frequently Asked Questions</h2>
-			<details>
-				<summary>Is poop edible?</summary>
-				<p>Absolutely not. Trust us on this one.</p>
-			</details>
-			<details>
-				<summary>Why make a site about poop?</summary>
-				<p>Because someone had to do it, and we're clandestine researchers of bowel behavior.</p>
-			</details>
-			<details>
-				<summary>Why is poop brown?</summary>
-				<p>Bile pigments break down in your intestines, giving stool its distinctive color.</p>
-			</details>
-			<details>
-				<summary>Can I major in Poopology?</summary>
-				<p>Yes, at Cacayfri University (online campus coming soon). Enrollment is... rolling.</p>
-			</details>
-			<details>
-				<summary>Does my poop have a soul?</summary>
-				<p>Only on Tuesdays, and only if you've eaten tacos.</p>
-			</details>
-			<details>
-				<summary>Is it true that you can tell a person's personality from their poop?</summary>
-				<p>Only if they're an artist. Otherwise, it's just a crappy guess.</p>
-			</details>
-			<details>
-				<summary>What's the best music to poop to?</summary>
-				<p>We recommend anything by The Rolling Stones or anything with a heavy bass drop.</p>
-			</details>
-		</article>
-		<article id="contact">
-			<h2>Contact Us</h2>
-			<form id="contact-form">
-				<label>
-					Name:
-					<input type="text" title="Your real name. Or a fake one. We'll never know." />
-				</label>
-				<label>
-					Email:
-					<input type="email" title="Optional. We'll reply to everyone as 'Dear Pooper'." />
-				</label>
-				<label>
-					Message:
-					<textarea rows="3" title="Our raccoon editorial board appreciates specificity."></textarea>
-				</label>
-				<button type="button">Send</button>
-			</form>
-			<p>Follow us on <a href="#" title="We have 3 followers. Two are bots.">Twitter</a>, <a href="#" title="Our last post was a blurry photo of a toilet.">Instagram</a>, and <a href="#" title="The algorithm blessed us once. It has not returned.">TikTok</a> for more daily dung updates.</p>
-		</article>
-		<article id="expert-interviews">
-			<h2>Expert Interviews</h2>
-			<p>We sat down—well, squatted—with the world's leading minds to flush out the truth.</p>
-			<h3>Featured Experts</h3>
-			<ul>
-				<li><strong>Prof. Linda Fecalia</strong>, Chair of Stoolistics at Caca University—maps toilet turbulence with AI-powered splash sensors.</li>
-				<li><strong>Sir Reginald Flushworth&nbsp;III</strong>, Royal Historian of Privy Affairs—claims King Henry&nbsp;VIII wrote breakup letters on parchment recycled from royal TP.</li>
-				<li><strong>Dr. Elon Poosk</strong>, Rocket-Propelled Relief Specialist—investigates zero-G bowel movements aboard the ISS ("It's all about the thrust vectoring").</li>
-				<li><strong>Stanksy</strong>, Anonymous Graffiti-Poop Artist—turns public restrooms into satirical galleries overnight.</li>
+		</section>
+
+		<section id="secret-section" class="plate plate-dark" hidden>
+			<header class="plate-head">
+				<p class="eyebrow">Sealed Archive</p>
+				<h2>Documents the Institute Neither Confirms Nor Possesses</h2>
+				<p>You were not meant to find this. In fact, nobody was meant to find anything, ever.</p>
+			</header>
+			<ul class="oddities">
+				<li><b>Item 1.</b> A letter from 1743 declaring the Institute founded. It is dated 2019 and signed by a chair.</li>
+				<li><b>Item 2.</b> The minutes of the meeting where the minutes were abolished. They are very long.</li>
+				<li><b>Item 3.</b> A map of the building. The map says the building is in Sydney. The building disagrees, but has not been consulted.</li>
+				<li><b>Item 4.</b> Gérard the pigeon's last known words: "Not the windshield." He did not mean it as advice.</li>
+				<li><b>Item 5.</b> A form to request this archive. Filling it in is how you got here, retroactively.</li>
 			</ul>
-			<h3>Interview Highlights</h3>
-			<details>
-				<summary>Prof. Fecalia on Splash Dynamics</summary>
-				<p>"Our simulations show that a shallow bowl angle can cut backsplash by 42%. Unfortunately, it also doubles the acoustic resonance, making each plop sound like a timpani drum solo."</p>
-			</details>
-			<details>
-				<summary>Sir Flushworth on Historical Hygiene</summary>
-				<p>"Contrary to popular belief, medieval knights carried <em>poop swords</em>—essentially oversized spatulas—for battlefield emergencies."</p>
-			</details>
-			<details>
-				<summary>Dr. Poosk on Space Poop</summary>
-				<p>"In microgravity, every turd is technically an astronaut, free-floating and full of potential. We just try to keep them from achieving escape velocity."</p>
-			</details>
-			<details>
-				<summary>Stanksy on Art as Excrement</summary>
-				<p>"Art is subjective. Poop is objective. Combine the two, and you have a masterpiece people can smell from across the hall."</p>
-			</details>
-		</article>
-		<!-- SECRET SECTION — revealed by pressing Shift+S -->
-		<article id="secret-section" data-hidden="true">
-			<h2>🤫 The Secret Section</h2>
-			<p><em>You weren't supposed to find this. And yet, here you are. A true Cacayfri scholar.</em></p>
-			<h3>Classified Poop Intelligence</h3>
-			<ul>
-				<li>Kopi Luwak, the world's most expensive coffee, is made from beans eaten and excreted by civets. You've probably served it at a dinner party.</li>
-				<li>There is a real village in Dorset called <strong>Shitterton</strong>. The residents are very proud.</li>
-				<li>NASA's Apollo 10 mission transcript contains the phrase "Give me a napkin quick" in reference to a free-floating object. This is real. You can look it up.</li>
-				<li>The average person spends ~3 years of their life on the toilet. We hope some of it was spent here.</li>
-				<li>There is a Poop Museum on the Isle of Wight with a 4.5-star Tripadvisor rating. We're gunning for 5.</li>
-			</ul>
-			<h3>The Forbidden Cacayfri Lore</h3>
-			<p>It is said the founder of Cacayfri had a vision one Thursday evening, involving a wombat, a spreadsheet, and three too many espressos. The result was this website. The founder has never confirmed nor denied this story.</p>
-			<p>There are allegedly <strong>7 more secret sections</strong> hidden on this page. We have not confirmed this. The number 7 was chosen arbitrarily to stress you out.</p>
-			<blockquote title="Hold this quote for 800ms to unlock something.">“The truth is out there. It's brown and about 128g.” — Unknown Thinker</blockquote>
-			<p><small><em>Press Shift+S again to close. Or don't. We don't control your life.</em></small></p>
-		</article>
+			<h3 class="req-title">Requisition Forms</h3>
+			<p class="fine">Each form authorises a change to the building. Most are locked behind a feat. Use responsibly, or don't.</p>
+			<div class="requisitions" id="requisitions"></div>
+			<p class="fine">The Institute reminds you that there are no further secrets. There are, in fact, seven. Press Shift+S again to close the archive, which will then never have existed.</p>
+		</section>
 	</main>
+
 	<footer>
-		<p>&copy; 2025 Cacayfri - All rights reserved, including on your droppings. Yes, we own your poop now.</p>
-		<nav>
-			<a href="https://ayfri.com" title="He made this. On purpose. Deliberately.">The so-called “Author”</a>
-		</nav>
-		<p class="footer-hint">psst — press Shift+S for a secret. or type “poop”. or the konami code (↑↑↓↓←→←→BA). we’re not your mum.</p>
+		<div class="seal seal-sm" aria-hidden="true"></div>
+		<p>&copy; <span id="year">2026</span> The Cacayfri Institute. All rights reserved, including those you did not know you had.</p>
+		<p><a href="https://ayfri.com" rel="noopener" title="A person. On purpose.">Commissioned by Ayfri</a> &middot; Hints: Shift+S, type a word, or the Konami code</p>
 	</footer>
+
+	<div id="toasts" aria-live="polite"></div>
 </body>
 </html>

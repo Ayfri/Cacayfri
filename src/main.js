@@ -1,98 +1,105 @@
 import './style.css';
-import './css/layout.css';
-import './css/components.css';
-
 import './js/easter-eggs.js';
-import { evaluateQuiz } from './js/quiz.js';
-import { submitStory } from './js/submissions.js';
-import { subscribeNewsletter } from './js/newsletter.js';
+import { BRISTOL } from './js/bristol.js';
+import { initGames } from './js/games.js';
+import { initMascot } from './js/mascot.js';
+import { initSeals } from './js/seal.js';
+import { pick, renderBest, runSteps, toast } from './js/utils.js';
 
-// ── Console art ───────────────────────────────────────────────
-console.log(
-  `%c
-  ██████╗ ██████╗  ██████╗ ██████╗
-  ██╔══██╗██╔══██╗██╔═══██╗██╔══██╗
-  ██████╔╝██████╔╝██║   ██║██████╔╝
-  ██╔═══╝ ██╔══██╗██║   ██║██╔═══╝
-  ██║     ██║  ██║╚██████╔╝██║
-  ╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚═╝  💩
+document.documentElement.classList.add('js');
+document.getElementById('year').textContent = new Date().getFullYear();
 
-  The Encyclopedia of Poop
-  `,
-  'color:#6b4a2f;font-family:monospace;font-size:11px;line-height:1.2'
-);
-console.log('%c👋 Oh hello, curious developer. Reading source code about poop? That\'s a very specific life choice.', 'color:#a87e5e;font-size:14px');
-console.log('%c🤫 HINT: Try pressing Shift+S on the page. Or typing "poop". Or the Konami code. We have layers.', 'color:purple;font-size:13px');
+/** Collection: a pedestal showing one item, plus a list to swap it. */
+const list = document.getElementById('bristol');
+const glyph = document.getElementById('exhibit-item');
+const [label, title, text] = ['exhibit-label', 'exhibit-title', 'exhibit-text'].map((id) => document.getElementById(id));
 
-// ── Poop of the Day ───────────────────────────────────────────
-document.addEventListener('DOMContentLoaded', () => {
-	const poopsOfTheDay = [
-		'Bristol Type 1: Hard, separate lumps. A pointillist masterpiece, if you\'re into that kind of thing.',
-		'Bristol Type 2: Sausage-shaped, but lumpy. The work of a sculptor with questionable taste.',
-		'Bristol Type 3: Like a sausage but with cracks. Rustic pottery for the discerning connoisseur.',
-		'Bristol Type 4: Smooth and soft, like a snake. Classical perfection for the boring type.',
-		'Bristol Type 5: Soft blobs with clear-cut edges. The easy-going avant-garde. So uninspired.',
-		'Bristol Type 6: Fluffy pieces with ragged edges. Abstract expressionism for amateurs.',
-		'Bristol Type 7: Entirely liquid. The watercolour of digestion — or just a bad meal.',
-	];
-	const poopEl = document.getElementById('poop-of-the-day');
-	if (poopEl) poopEl.textContent = poopsOfTheDay[Math.floor(Math.random() * poopsOfTheDay.length)];
+function display(index) {
+	const item = BRISTOL[index];
+	glyph.innerHTML = item.glyph;
+	label.textContent = `On the pedestal: ${item.name}`;
+	title.textContent = item.title;
+	text.textContent = item.text;
+	list.querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-current', String(i === index)));
+}
+for (const [i, item] of BRISTOL.entries()) {
+	const li = document.createElement('li');
+	li.innerHTML = `<button type="button"><span class="num">${i + 1}</span><svg viewBox="0 0 120 80" aria-hidden="true"><rect y="63" width="120" height="17" fill="url(#plinth)"/>${item.glyph}</svg><span>${item.short}</span></button>`;
+	li.firstChild.onclick = () => display(i);
+	list.append(li);
+}
+display(Math.floor(Math.random() * BRISTOL.length));
 
-	// ── Scroll reveal ──────────────────────────────────────────
-	const revealObserver = new IntersectionObserver((entries) => {
-		entries.forEach(entry => {
-			if (entry.isIntersecting) {
-				entry.target.classList.replace('reveal-hidden', 'reveal-visible');
-				revealObserver.unobserve(entry.target);
-			}
-		});
-	}, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+/** Theme: follows the OS until the visitor picks one. */
+const themeBtn = document.getElementById('theme-btn');
+const setTheme = (night) => {
+	document.documentElement.dataset.theme = night ? 'night' : 'day';
+	themeBtn.setAttribute('aria-pressed', String(night));
+	themeBtn.textContent = night ? 'Day soil' : 'Night soil';
+};
+setTheme((localStorage.getItem('cacayfri-theme') ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day')) === 'night');
+themeBtn.onclick = () => {
+	const night = document.documentElement.dataset.theme !== 'night';
+	localStorage.setItem('cacayfri-theme', night ? 'night' : 'day');
+	setTheme(night);
+};
 
-	document.querySelectorAll('article').forEach((el, i) => {
-		el.classList.add('reveal-hidden');
-		el.style.transitionDelay = `${(i % 3) * 60}ms`;
-		revealObserver.observe(el);
-	});
-
-	// ── 3D tilt on article cards ───────────────────────────────
-	document.querySelectorAll('article').forEach(card => {
-		card.addEventListener('mousemove', e => {
-			const r = card.getBoundingClientRect();
-			const x = (e.clientX - r.left) / r.width  - 0.5;
-			const y = (e.clientY - r.top)  / r.height - 0.5;
-			card.style.transform = `translateY(-4px) rotateY(${x * 5}deg) rotateX(${-y * 4}deg)`;
-			card.style.transition = 'transform 0.1s ease';
-		});
-		card.addEventListener('mouseleave', () => {
-			card.style.transform = '';
-			card.style.transition = 'transform 0.4s cubic-bezier(0.23,1,0.32,1), box-shadow 0.4s cubic-bezier(0.23,1,0.32,1)';
-		});
-	});
-
-	// Attach form buttons
-	document.querySelector('#poop-quiz button')?.addEventListener('click', evaluateQuiz);
-	document.querySelector('#user-submissions button')?.addEventListener('click', submitStory);
-	document.querySelector('#newsletter-form button')?.addEventListener('click', subscribeNewsletter);
-
-	// Contact form troll
-	document.querySelector('#contact-form button')?.addEventListener('click', () => {
-		const msgs = [
-			'📨 Message received! It will be reviewed by our team of rabid raccoons within 3-5 business decades.',
-			'📬 Sent! We\'ve printed it, framed it, and lit it on fire for warmth.',
-			'✅ Thanks for reaching out! (We have blocked your email address as a precaution.)',
-		];
-		window.showToast?.(msgs[Math.floor(Math.random() * msgs.length)], 6000);
-	});
-
-	// Random click troll (low probability)
-	document.body.addEventListener('click', () => {
-		if (Math.random() < 0.07) {
-			const msgs = [
-				'💩 Bold click. Very bold.',
-				'You clicked. Nothing happened. Isn\'t that the whole internet?',
-				`🏅 Click #${Math.floor(Math.random()*9999+1)} registered. No reward.`,
-			];
-			window.showToast?.(msgs[Math.floor(Math.random() * msgs.length)]);
-		}
-	});
+/** Boutique: every purchase is acknowledged and none ever completes. */
+const cartCount = document.getElementById('cart-count');
+document.querySelector('.shop').addEventListener('click', (e) => {
+	const item = e.target.closest('.buy')?.closest('li');
+	if (!item) return;
+	cartCount.textContent = Number(cartCount.textContent) + 1;
+	toast(item.dataset.toast);
 });
+document.getElementById('cart-btn').onclick = () => {
+	const n = Number(cartCount.textContent);
+	toast(n ? `Basket: ${n} item${n > 1 ? 's' : ''}. Checkout is "ongoing". It has been ongoing since 1743.` : 'The basket is empty. It is a beautiful, empty basket, and the Institute is proud of it.');
+};
+
+/** Correspondence: one form, three subjects, one raccoon. */
+const REPLIES = {
+	story: [
+		'Story received. The raccoon has read it, understood it, and requested a day off.',
+		'Deposited. It will be read aloud at the next General Assembly, to a colon.',
+	],
+	newsletter: [
+		'Enrolled. Your first bulletin arrives at 3 AM, in the form of a feeling.',
+		'Enrolled. Frequency: unpredictable. Content: unclear. Unsubscribing: a matter of interpretation.',
+	],
+	complaint: [
+		'Complaint filed. It has been forwarded to the department that handles complaints about the department.',
+		'Complaint received and respected. A reply will follow, in a manner of speaking.',
+	],
+};
+const form = document.getElementById('contact-form');
+form.addEventListener('submit', async (e) => {
+	e.preventDefault();
+	const { subject, email, message } = Object.fromEntries(new FormData(form));
+	if (subject === 'newsletter' ? !email.trim() : !message.trim()) {
+		toast(subject === 'newsletter' ? 'An email is required. The ferret needs somewhere to send nothing.' : 'The raccoon cannot process an empty message. It has tried.');
+		return;
+	}
+	await runSteps(form.querySelector('button'), [
+		['Stamping...', 700],
+		['Consulting the notary in Lyon...', 900],
+		['Waking the raccoon...', 800],
+	]);
+	toast(pick(REPLIES[subject]), 7000);
+	form.reset();
+});
+
+/** Sections fade in on scroll. */
+const reveal = new IntersectionObserver((entries) => {
+	for (const entry of entries) {
+		if (!entry.isIntersecting) continue;
+		entry.target.classList.add('in');
+		reveal.unobserve(entry.target);
+	}
+}, { threshold: 0.06, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.hero, .plate:not([hidden])').forEach((s) => reveal.observe(s));
+
+initMascot();
+initSeals();
+initGames();
+renderBest();
